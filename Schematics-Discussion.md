@@ -1,9 +1,11 @@
 # Discussing the schematics
 how to free even more pins on that little attiny85...
 
-## Version 0.6 updates from Chris
+## Version 0.6 & 07 updates from Chris and dusjagr
 
-![Updated Schematics v0.6,Chris & dusjagr re-design](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V06.png)
+Still confused about the possibility to detect if the mini-jack is plugged using the "normally connected" part of the jack-socket?
+
+![Updated Schematics v0.7,Chris & dusjagr re-design](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V07.png)
 
 Parts:
 * R1-4: 10K (Voltage dividers)
