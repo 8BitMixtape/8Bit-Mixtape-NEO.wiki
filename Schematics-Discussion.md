@@ -3,7 +3,7 @@ how to free even more pins on that little attiny85...
 
 ## Version 0.6 updates from Chris
 
-![Updated Schematics v0.5, Uwe's Redesign](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V06.png)
+![Updated Schematics v0.6,Chris & dusjagr re-design](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V06.png)
 
 Parts:
 * R1-4: 10K (Voltage dividers)
