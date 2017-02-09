@@ -43,6 +43,13 @@ Parts:
 * C2: 1uF (Output Filter)
 * C3: 100nF (Voltage stabilization)
 
+
+## Version 0.2 first prototype with etched board
+
+![Updated Schematics v0.2, dusjagr & iyok](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/images_schematics/8Bit-MixTape_schematics2.png)
+
+
+
 Others: Do we need extra caps for the NEO-pixels?
 
 # Basic stuff we need
