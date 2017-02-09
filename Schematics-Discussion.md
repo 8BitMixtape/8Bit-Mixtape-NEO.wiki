@@ -46,7 +46,7 @@ Parts:
 
 ## Version 0.2 first prototype with etched board
 
-![Updated Schematics v0.2, dusjagr & iyok](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/images_schematics/8Bit-MixTape_schematics2.png)
+![Updated Schematics v0.2, dusjagr & iyok](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8Bit-MixTape_schematics2.png)
 
 
 
