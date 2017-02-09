@@ -1,6 +1,22 @@
 Welcome to the 8bitMixTape-SoundProg2085 wiki!
 
-Making some notes....
+# 8bitMixTape-SoundProg2085
+ New Attiny85 based edition with Bootloader to program it via sound
+
+Inspired by the bootloader for atmega by Christoph Haberer and other implementations by Fredrik...
+* http://www.hobby-roboter.de/forum/viewtopic.php?f=4&t=127
+* http://www.fredrikolofsson.com/f0blog/?q=node%2F596
+
+Not found anything yet for attiny, except that's it's a bit more challenging to make bootloaders.
+* http://www.mikrocontroller.net/articles/Konzept_f%C3%BCr_einen_ATtiny-Bootloader_in_C
+
+Can we maybe use the same bootloader to program via blinking lights?
+* https://www.wayneandlayne.com/blinky_programmer/
+
+# Bootloader in progress
+see devel repo here: 
+* Iyoks devel: https://github.com/ATtinyTeenageRiot/TinyAudioBoot
+* forked and improved by Chris: https://github.com/ChrisMicro/TinyAudioBoot
 
 # Uses of this AudipProg-Bootloader
 
