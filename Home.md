@@ -18,7 +18,7 @@ see devel repo here:
 * Iyoks devel: https://github.com/ATtinyTeenageRiot/TinyAudioBoot
 * forked and improved by Chris: https://github.com/ChrisMicro/TinyAudioBoot
 
-# Uses of this AudipProg-Bootloader
+# Uses of this AudioProg-Bootloader
 
 ## For the tape
 
