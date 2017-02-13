@@ -14,19 +14,21 @@ doesnt work on CocoMake7 \(yet\)
 
 works ok...
 
+https://github.com/adafruit/Adafruit\_NeoPixel
+
 ## Making Sound
 
 ### CocoSynth
 
 adapted from illutron to work \(only\) on attiny85/84.
 
-https://github.com/CocoMake7Addons/CocoSynth
+[https://github.com/CocoMake7Addons/CocoSynth](https://github.com/CocoMake7Addons/CocoSynth)
 
 ### Chris the\_synth
 
 added attiny85 support to fork from illutron's library. uses only 1 timer on PB1 \(for attiny85\)
 
-https://github.com/ChrisMicro/the\_synth
+[https://github.com/ChrisMicro/the\\_synth](https://github.com/ChrisMicro/the\_synth)
 
 ## Other libraries to think about
 
@@ -37,6 +39,4 @@ can we use it together with the touch library?
 ### Baby?
 
 have the attiny as a midi-device?
-
-
 
