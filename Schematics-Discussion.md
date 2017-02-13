@@ -10,7 +10,7 @@ how to free even more pins on that little attiny85...
 
 Still confused about the possibility to detect if the mini-jack is plugged using the "normally connected" part of the jack-socket?
 
-![Updated Schematics v0.7,Chris & dusjagr re-design](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V07.png)
+![Updated Schematics v0.7,Chris & dusjagr re-design](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V07.png)
 
 Parts:
 
@@ -38,7 +38,7 @@ Pin Use:
 
 ## Version 0.5 updates from Uwe
 
-![Updated Schematics v0.5, Uwe's Redesign](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/blob/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V05.png)
+![Updated Schematics v0.5, Uwe's Redesign](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/Schematics_85SoundProg_MixTape_V05.png)
 
 Parts:
 
