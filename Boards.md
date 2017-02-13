@@ -1,4 +1,4 @@
-# First board design, based on Schematics 0.2 {#t-cloned-}
+# First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
 
