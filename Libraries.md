@@ -18,9 +18,9 @@ works ok...
 
 ## Making Sound
 
-### the\_synth by illutron and dlz
+### the\_synth by illutron and dzl
 
-https://github.com/dzlonline/the\_synth
+[https://github.com/dzlonline/the\\_synth](https://github.com/dzlonline/the\_synth)
 
 ### CocoSynth
 
