@@ -4,7 +4,7 @@ how to free even more pins on that little attiny85...
 
 ## Version 0.X by chris test
 
-![](/assets/8BitMixedTapeNeoprenEdition.jpg)
+
 
 ## Version 0.6 & 07 updates from Chris and dusjagr
 
