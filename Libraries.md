@@ -1,5 +1,42 @@
-other library for controlling the Neo-pixels (also known as WS2812B)
+## Controlling the NEO-pixels
 
-* https://github.com/FastLED/FastLED
+### FastLED
+
+other library for controlling the Neo-pixels \(also known as WS2812B\)
+
+* [https://github.com/FastLED/FastLED](https://github.com/FastLED/FastLED)
 
 We might need to rewrite them to comine it with the sound-generation library. it's all about timing!
+
+doesnt work on CocoMake7 \(yet\)
+
+### Adafruit library
+
+works ok...
+
+## Making Sound
+
+### CocoSynth
+
+adapted from illutron to work \(only\) on attiny85/84.
+
+https://github.com/CocoMake7Addons/CocoSynth
+
+### Chris the\_synth
+
+added attiny85 support to fork from illutron's library. uses only 1 timer on PB1 \(for attiny85\)
+
+https://github.com/ChrisMicro/the\_synth
+
+## Other libraries to think about
+
+### coconuts?
+
+can we use it together with the touch library?
+
+### Baby?
+
+have the attiny as a midi-device?
+
+
+
