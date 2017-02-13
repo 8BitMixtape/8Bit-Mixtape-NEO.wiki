@@ -2,7 +2,9 @@
 
 ### Conflicts of timers from these libraries?
 
-hmmmm?
+hmmmm? how are these libs to communicate with the neo-pixel in conflict with the other key-libraries to create sound, keep the timing correct for decent techno-mucke 130BPM forever? sequencers?
+
+What is more important? Cool LEDs or good sound?
 
 ### FastLED
 
