@@ -14,9 +14,13 @@ doesnt work on CocoMake7 \(yet\)
 
 works ok...
 
-https://github.com/adafruit/Adafruit\_NeoPixel
+[https://github.com/adafruit/Adafruit\\_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
 
 ## Making Sound
+
+### the\_synth by illutron and dlz
+
+https://github.com/dzlonline/the\_synth
 
 ### CocoSynth
 
@@ -29,6 +33,10 @@ adapted from illutron to work \(only\) on attiny85/84.
 added attiny85 support to fork from illutron's library. uses only 1 timer on PB1 \(for attiny85\)
 
 [https://github.com/ChrisMicro/the\\_synth](https://github.com/ChrisMicro/the\_synth)
+
+### one-liners
+
+usually we used OCR0, but could be easy to change.
 
 ## Other libraries to think about
 
