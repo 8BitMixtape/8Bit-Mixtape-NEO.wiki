@@ -37,5 +37,5 @@ If we get an online platform many more people will be abel to re-program their t
 
 ## Making of
 
-
+![](attiny_prototyping_tokyoHotel.jpg)
 
