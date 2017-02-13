@@ -1,5 +1,9 @@
 ## Controlling the NEO-pixels
 
+### Conflicts of timers from these libraries?
+
+hmmmm?
+
 ### FastLED
 
 other library for controlling the Neo-pixels \(also known as WS2812B\)
