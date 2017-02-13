@@ -12,3 +12,11 @@
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/FirstPrototype_Neo03/attiny_prototyping_tokyoHotel.jpg)
 
+
+
+
+
+hallo
+
+![](attiny_prototyping_tokyoHotel.jpg)
+
