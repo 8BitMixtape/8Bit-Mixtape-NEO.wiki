@@ -35,9 +35,7 @@ If we get an online platform many more people will be abel to re-program their t
 * FreiBots low-cost minimal
 * Coconuts
 
-## Making of
 
-![](attiny_prototyping_tokyoHotel.jpg)
 
 
 
