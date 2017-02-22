@@ -6,7 +6,18 @@ I started from scratch again. making sure everything fits and is centered.
 * buttons fit both 6mm and 12mm packages
 * ISP possible connectivity on backside. needed at all?
 * put a switch on top
-* 
+* where to put the Sound-prog LED?
+* Tape2Tape connector on top or below board?
+
+### Shenzhen ready
+think about extending the design for shenzhen style manufacturing. 
+See examples from 2016: http://wiki.sgmk-ssam.ch/wiki/Shenzhen_Ready
+
+* extra features on the backside...
+* ISP smd plug?
+* Extra pads on the back for adding volume poti, flat wheel.
+
+
 
 ### Tapes talking to each other using mini-jack cables?
 
