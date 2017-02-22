@@ -24,7 +24,7 @@ doesnt work on CocoMake7 \(yet\)
 
 ### Adafruit library
 
-works ok... 
+works ok...
 
 [https://github.com/adafruit/Adafruit\\_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
 
@@ -85,6 +85,10 @@ added attiny85 support to fork from illutron's library. uses only 1 timer on PB1
 Now sound comes out on PB1, which frees the original timer again for delay\(\) and millis\(\).
 
 Does it sound the same? still testing...
+
+### Other synths by Chris
+
+See his examples here: https://github.com/ChrisMicro/AttinySound
 
 ### one-liners
 
