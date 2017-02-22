@@ -66,7 +66,9 @@ added another big cap on the neo-pixel power, 220uF and 100uF on the other side.
 
 How should we power the board? Turns out if we don't use brown-out detection we can still run it on lipo's!!
 
-## 
+## Why??
+
+![](85SoundProg_minimal-NEO.png)
 
 
 
