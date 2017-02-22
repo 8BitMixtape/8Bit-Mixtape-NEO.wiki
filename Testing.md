@@ -4,13 +4,11 @@ Finally i could finish my prototype! And it seems to work...
 
 only had 12k resistors, but doesnt matter
 
-
-
 # Uploading the first codes
 
 First upload the bootloader. i tried to do it from the arduino... but not sure if it works. best to use the pre-combiled hex from chris. so we all have the same stuff on the board.
 
-https://github.com/ChrisMicro/AttinySound/tree/master/AudioBoot
+[https://github.com/ChrisMicro/AttinySound/tree/master/AudioBoot](https://github.com/ChrisMicro/AttinySound/tree/master/AudioBoot)
 
 ### set the fuses
 
@@ -18,7 +16,7 @@ https://github.com/ChrisMicro/AttinySound/tree/master/AudioBoot
 
 ### upload the bootloader
 
-\* upload the code: avrdude -v -pattiny85 -c avrisp -P/dev/ttyACM0 -b19200 -Uflash:w:/.../AttinySound-master/AudioBoot/AudioBootAttiny85\_InputPB3\_LEDPB1.hex:i 
+\* upload the code: avrdude -v -pattiny85 -c avrisp -P/dev/ttyACM0 -b19200 -Uflash:w:/.../AttinySound-master/AudioBoot/AudioBootAttiny85\_InputPB3\_LEDPB1.hex:i
 
 ### Testing
 
@@ -26,7 +24,7 @@ what you should see now is a slow blink on PB1, hopefully you have an LED there.
 
 You can already test with the premade .wav files. maybe even directly from your browser:
 
-https://raw.githubusercontent.com/ChrisMicro/AttinySound/master/wavForAudioBoot/\_000\_testComponents.ino.wav
+[https://raw.githubusercontent.com/ChrisMicro/AttinySound/master/wavForAudioBoot/\\_000\\_testComponents.ino.wav](https://raw.githubusercontent.com/ChrisMicro/AttinySound/master/wavForAudioBoot/\_000\_testComponents.ino.wav)
 
 When uploading \(playing the song\) the LED starts blinink faster, and the code starts to run, when upload finished
 
@@ -36,9 +34,9 @@ I had to reduce the volume slightly from max... between 50-90% of my laptop volu
 
 ## Installing the hex2wav java thingy
 
-
-
 # The Capacitor stories
+
+## Reducing the noise on the Analog pins
 
 
 
