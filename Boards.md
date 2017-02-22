@@ -1,3 +1,13 @@
+# We have to give it a NAME!!!
+
+Brainstorming:
+* ATINY Synthetizer
+* 8bit Mixtape - NEO
+* NEO 8bit Mixtape
+* Berliner Schule 2000
+* Tokyo School
+* 
+
 # Desiging a new Board, hand-etching and beyond for production
 
 ![](Attiny_NEO_newPCB-empty.png)
