@@ -58,17 +58,19 @@ let's add another Angst-Kondenserli.
 
 100nF on the chip... hmmmm, didnt help
 
-Changing the power supply from the DIY powerbank to arduino, powered via USB from laptop -&gt; much better!
+Changing the power supply from the DIY powerbank to arduino, powered via USB from laptop -&gt; kinda better!
 
-added another big cap on the neo-pixel power, 220uF and 100uF on the other side. 100nF was already there.
+added another big cap on the neo-pixel power, 220uF on the other side. 100nF was already there.
 
 ## Power Management
 
 How should we power the board? Turns out if we don't use brown-out detection we can still run it on lipo's!!
 
+Now powering it from a lipo-charger unit, with battery protection. testing how long it lasts... but i guess with these small coin-lipos not too long.
+
+![](Attiny_NEO_PowerManagement.jpg)
+
 ## Why??
 
 ![](85SoundProg_minimal-NEO.png)
-
-
 
