@@ -16,11 +16,23 @@ We might need to rewrite them to comine it with the sound-generation library. it
 
 doesnt work on CocoMake7 \(yet\)
 
+* Much more versatile color functions and pixelshaders, pre-defined colors and everything
+* uses more space
+* weird timing issues when in combination with the\_synth
+* sometimes crashed on the attiny in combination wiht sound making
+* some tststs... high-pitch is still audible on the soundport
+
 ### Adafruit library
 
-works ok...
+works ok... 
 
 [https://github.com/adafruit/Adafruit\\_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
+
+* seems to be a bit smaller than FastLED
+
+* more stable
+
+* some tststs... high-pitch is still audible on the soundport
 
 ## Making Sound
 
@@ -34,7 +46,7 @@ adapted from illutron to work \(only\) on attiny85/84.
 
 [https://github.com/CocoMake7Addons/CocoSynth](https://github.com/CocoMake7Addons/CocoSynth)
 
-uses PB0 \(OCR0\) so some timers are disabled, but delay and millis was recoded into the CocoSynth library. timing not always so precise. also some issues with the analogRead. on the Attiny85 seems ADC is also turned off, but can be turned back on in the code.
+uses PB0 \(OCR0\) so some timers are disabled, but delay\(\) and millis\(\) was recoded into the CocoSynth library. timing not always so precise. also some issues with the analogRead. on the Attiny85 seems ADC is also turned off, but can be turned back on in the code.
 
 `#include <core_adc.h>`
 
@@ -44,33 +56,35 @@ uses PB0 \(OCR0\) so some timers are disabled, but delay and millis was recoded 
 
 `int main(void) {`
 
-`    //disable millis & pwm`
+`//disable millis & pwm`
 
-`    //init();`
+`//init();`
 
-`    //enable analogRead`
+`//enable analogRead`
 
-`    ADC_PrescalerSelect( ADC_ARDUINO_PRESCALER );`
+`ADC_PrescalerSelect( ADC_ARDUINO_PRESCALER );`
 
-`    ADC_Enable();`
+`ADC_Enable();`
 
-`    setup();`
+`setup();`
 
-`    for (;;)`
+`for (;;)`
 
-`        loop();`
+`loop();`
 
-`    return 0;`
+`return 0;`
 
 `}`
-
-
 
 ### Chris the\_synth
 
 added attiny85 support to fork from illutron's library. uses only 1 timer on PB1 \(for attiny85\)
 
 [https://github.com/ChrisMicro/the\_synth](https://github.com/ChrisMicro/the\_synth)
+
+Now sound comes out on PB1, which frees the original timer again for delay\(\) and millis\(\).
+
+Does it sound the same? still testing...
 
 ### one-liners
 
