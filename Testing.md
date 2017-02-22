@@ -54,8 +54,6 @@ Lets' look closer. hmmm some oscillation...
 
 let's add another Angst-Kondenserli.
 
-![](ADC_noise_oszi1.jpg)
-
 **Results:**
 
 100nF on the chip... hmmmm, didnt help
