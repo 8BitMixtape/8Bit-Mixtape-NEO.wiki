@@ -50,7 +50,7 @@ seems too noisy!
 
 Lets' look closer. hmmm some oscillation...
 
-![](/assets/ADC_noise_oszi1.jpg)
+![](/ADC_noise_oszi1.jpg)
 
 let's add another Angst-Kondenserli.
 
@@ -61,4 +61,12 @@ let's add another Angst-Kondenserli.
 Changing the power supply from the DIY powerbank to arduino, powered via USB from laptop -&gt; much better!
 
 added another big cap on the neo-pixel power, 220uF and 100uF on the other side. 100nF was already there.
+
+## Power Management
+
+How should we power the board? Turns out if we don't use brown-out detection we can still run it on lipo's!!
+
+## 
+
+
 
