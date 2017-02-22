@@ -34,11 +34,13 @@ I had to reduce the volume slightly from max... between 50-90% of my laptop volu
 
 ## Installing the hex2wav java thingy
 
-# The Capacitor stories
+had to install default-jar... then open like this:
+
+`~/Arduino/AttinySound-master/AudioBoot$ java -jar AudioBootAttiny85.jar`
+
+## The Capacitor stories
 
 ## Reducing the noise on the Analog pins
-
-
 
 
 
