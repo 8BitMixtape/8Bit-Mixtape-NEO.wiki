@@ -42,8 +42,10 @@ maybe... but the coins are too small.
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8BitMixTapeClone.PNG)
 
 ### dusjagr sets up proto-lab in Tokyo hotelroom
-
+let's get another prototype working
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)
-
+prototyping in hotel room. not really the best setup
 ![](attiny_prototyping_tokyoHotel.jpg)
+ugly backside... added big caps and that charging unit from china.
+![](Attiny_NEO_PowerManagement.jpg)
 
