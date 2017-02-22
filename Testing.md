@@ -44,5 +44,13 @@ on the sound prog, should we use 100nF or 10nF. both worked fine for me... \(i t
 
 ## Reducing the noise on the Analog pins
 
+seems too noisy!
+
+![](ADC_noise_oszi2.jpg)
+
+Lets' look closer
+
+
+
 
 
