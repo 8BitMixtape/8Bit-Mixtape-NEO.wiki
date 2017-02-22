@@ -50,7 +50,7 @@ seems too noisy!
 
 Lets' look closer. hmmm some oscillation...
 
-![](/ADC_noise_oszi1.jpg)
+![](ADC_noise_oszi1.jpg)
 
 let's add another Angst-Kondenserli.
 
