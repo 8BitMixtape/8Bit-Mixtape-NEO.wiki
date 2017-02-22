@@ -40,6 +40,8 @@ had to install default-jar... then open like this:
 
 ## The Capacitor stories
 
+on the sound prog, should we use 100nF or 10nF. both worked fine for me... \(i think\).
+
 ## Reducing the noise on the Analog pins
 
 
