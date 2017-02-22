@@ -34,15 +34,49 @@ adapted from illutron to work \(only\) on attiny85/84.
 
 [https://github.com/CocoMake7Addons/CocoSynth](https://github.com/CocoMake7Addons/CocoSynth)
 
+uses PB0 \(OCR0\) so some timers are disabled, but delay and millis was recoded into the CocoSynth library. timing not always so precise. also some issues with the analogRead. on the Attiny85 seems ADC is also turned off, but can be turned back on in the code.
+
+> \#include &lt;core\_adc.h&gt;
+>
+> //override arduino main function
+>
+> //make timer and pwm available for CocoSynth
+>
+> int main\(void\)
+>
+> {
+>
+>     //disable millis & pwm
+>
+>     //init\(\);
+>
+>     //enable analogRead
+>
+>     ADC\_PrescalerSelect\( ADC\_ARDUINO\_PRESCALER \);
+>
+>     ADC\_Enable\(\);
+>
+>     setup\(\);
+>
+>     for \(;;\)
+>
+>         loop\(\);
+>
+>     return 0;
+>
+> }
+
 ### Chris the\_synth
 
 added attiny85 support to fork from illutron's library. uses only 1 timer on PB1 \(for attiny85\)
 
-[https://github.com/ChrisMicro/the\\_synth](https://github.com/ChrisMicro/the\_synth)
+[https://github.com/ChrisMicro/the\_synth](https://github.com/ChrisMicro/the\_synth)
+
+
 
 ### one-liners
 
-usually we used OCR0, but could be easy to change.
+usually we used OCR0, but could be easy to change. DONE!
 
 ## Other libraries to think about
 
