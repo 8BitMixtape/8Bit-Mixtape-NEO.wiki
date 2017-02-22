@@ -1,3 +1,34 @@
+# Desiging a new Board, hand-etching and beyond for production
+
+![](Attiny_NEO_newPCB-empty.png)
+I started from scratch again. making sure everything fits and is centered. 
+* plugs on top or below?
+* buttons fit both 6mm and 12mm packages
+* ISP possible connectivity on backside. needed at all?
+* put a switch on top
+* 
+
+### Tapes talking to each other using mini-jack cables?
+
+The output of PB1 \(SOUND-PORT\) can also be used as CV, for Sequencer application.
+
+The input... before we always had them as little pin-headers on the side.
+
+* can we use stereo jack for connecting via normal cable?
+* input side, left channel for CV-in, right channel for sound-prog \(or Gate-in if used\)
+
+### Power-management
+
+#### main switch for off and reset
+
+hmmm... we need that push-switch.
+
+![](Mini-Push.jpg)
+
+#### Chargeable?
+
+maybe... but the coins are too small.
+
 # First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
