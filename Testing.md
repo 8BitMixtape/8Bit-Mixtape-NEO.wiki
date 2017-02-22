@@ -48,7 +48,17 @@ seems too noisy!
 
 ![](ADC_noise_oszi2.jpg)
 
-Lets' look closer
+Lets' look closer. hmmm some oscillation... let's add another Angst-Kondenserli.
+
+![](/assets/ADC_noise_oszi1.jpg)
+
+Results:
+
+hmmmm, didnt help
+
+Changing the power supply from the DIY powerbank to arduino, powered via USB from laptop -&gt; much better!
+
+added another big cap on the neo-pixel power, 220uF and 100uF on the other side. 100nF was already there.
 
 
 
