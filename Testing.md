@@ -48,15 +48,15 @@ seems too noisy!
 
 ![](ADC_noise_oszi2.jpg)
 
-Lets' look closer. hmmm some oscillation... 
+Lets' look closer. hmmm some oscillation...
 
-![](/assets/ADC_noise_oszi1.jpg)
+
 
 let's add another Angst-Kondenserli.
 
-Results:
+**Results:**
 
-hmmmm, didnt help
+100nF on the chip... hmmmm, didnt help
 
 Changing the power supply from the DIY powerbank to arduino, powered via USB from laptop -&gt; much better!
 
