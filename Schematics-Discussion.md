@@ -31,6 +31,9 @@ Pin Use:
 * GND\(pin4\):
 * Vcc\(pin8\): Power LED, stabilizing cap Vcc-GND. 
 
+## Minimal version for other sound toys
+![](85SoundProg_minimal-NEO.png)
+
 ## Version 0.X by chris test
 
 ![](8BitMixedTapeNeoprenEdition2.jpg)
