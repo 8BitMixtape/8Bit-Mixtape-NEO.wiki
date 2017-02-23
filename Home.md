@@ -1,6 +1,8 @@
-Welcome to the 8bitMixTape-SoundProg2085 wiki!
+# 8Bit Mixtape NEO
 
-# 8bitMixTape-SoundProg2085
+Welcome to the 8Bit Mixtape NEO wiki!
+
+#### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
 
 New Attiny85 based edition with Bootloader to program it via sound
 
