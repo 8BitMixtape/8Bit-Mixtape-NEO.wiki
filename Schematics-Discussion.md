@@ -2,9 +2,9 @@
 
 how to free even more pins on that little attiny85...
 
-## Version 0.8 Final - Changed Sound to PB1
+## Version 0.9 Final - small corrections...
 
-![](Schematics_85SoundProg_MixTape_V08.png)
+![](Schematics_85SoundProg_MixTape_V09.png)
 
 Parts:
 
@@ -32,6 +32,7 @@ Pin Use:
 * Vcc\(pin8\): Power LED, stabilizing cap Vcc-GND. 
 
 ## Minimal version for other sound toys
+
 ![](85SoundProg_minimal-NEO.png)
 
 ## Version 0.X by chris test
