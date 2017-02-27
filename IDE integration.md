@@ -22,8 +22,6 @@ Bootloader: **TinyAudioBoot Audio:PB3/PIN2 Led:PB1/PIN6**
 
 Core: **Arduino Core 16MHz \(PLL/NO.BOD\)**
 
-
-
 **TODO:**
 
 * rename the stuff to make it more easy to understand
