@@ -16,7 +16,21 @@ What does this mean?
 
 What is more important? Cool LEDs or good sound?
 
-### FastLED
+### Adafruit library
+
+works ok...
+
+[https://github.com/adafruit/Adafruit\\_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
+
+* seems to be a bit smaller than FastLED
+
+* more stable
+
+* some tststs... high-pitch is still audible on the soundport
+
+
+
+### FastLED (forget it. only causes troubles...)
 
 other library for controlling the Neo-pixels \(also known as WS2812B\)
 
@@ -30,18 +44,6 @@ doesnt work on CocoMake7 \(yet\)
 * uses more space
 * weird timing issues when in combination with the\_synth
 * sometimes crashed on the attiny in combination wiht sound making
-* some tststs... high-pitch is still audible on the soundport
-
-### Adafruit library
-
-works ok...
-
-[https://github.com/adafruit/Adafruit\\_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
-
-* seems to be a bit smaller than FastLED
-
-* more stable
-
 * some tststs... high-pitch is still audible on the soundport
 
 ## Making Sound
