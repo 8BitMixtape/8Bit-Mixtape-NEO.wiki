@@ -1,4 +1,6 @@
-# Got it working !!!
+# Got it working !!! Thx Iyok!
+
+![](hex2wav_IDE_integration_working_sn.jpg)
 
 ## Adding the Board to the Arduino IDE
 
