@@ -48,10 +48,6 @@ Juuhuuuu... some bugs:
 * Maximum storage space is wrong. FIXED
 * Where does it save the .wav file. FIXED
 
-uuhuuuuu...![](hex2wav_IDE_integration2.jpg)
-
-![](hex2wav_IDE_integration2.jpg)
-
 ![](hex2wav_IDE_integration2.jpg)
 
 fixing the file location
