@@ -1,17 +1,20 @@
 # We have to give it a NAME!!!
 
 Brainstorming:
+
 * ATINY Synthetizer
 * 8bit Mixtape - NEO
 * NEO 8bit Mixtape
 * Berliner Schule 2000
 * Tokyo School
 * 
+**-&gt; 8Bit Mixtape NEO**
 
 # Desiging a new Board, hand-etching and beyond for production
 
-![](Attiny_NEO_newPCB-empty.png)
-I started from scratch again. making sure everything fits and is centered. 
+![](Attiny_NEO_newPCB-empty.png)  
+I started from scratch again. making sure everything fits and is centered.
+
 * plugs on top or below?
 * buttons fit both 6mm and 12mm packages
 * ISP possible connectivity on backside. needed at all?
@@ -20,14 +23,13 @@ I started from scratch again. making sure everything fits and is centered.
 * Tape2Tape connector on top or below board?
 
 ### Shenzhen ready
-think about extending the design for shenzhen style manufacturing. 
-See examples from 2016: http://wiki.sgmk-ssam.ch/wiki/Shenzhen_Ready
+
+think about extending the design for shenzhen style manufacturing.   
+See examples from 2016: [http://wiki.sgmk-ssam.ch/wiki/Shenzhen\_Ready](http://wiki.sgmk-ssam.ch/wiki/Shenzhen_Ready)
 
 * extra features on the backside...
 * ISP smd plug?
 * Extra pads on the back for adding volume poti, flat wheel.
-
-
 
 ### Tapes talking to each other using mini-jack cables?
 
@@ -50,6 +52,14 @@ hmmm... we need that push-switch.
 
 maybe... but the coins are too small.
 
+#### 3V and on 16MHz -&gt; Overclocking
+
+does that really matter? Rumours go the attiny works only on 5V when set to 16MHZ, but it seems to run fine on the 3.7V LiPo. Here some notes about this.
+
+[https://learn.adafruit.com/introducing-trinket/16mhz-vs-8mhz-clock](https://learn.adafruit.com/introducing-trinket/16mhz-vs-8mhz-clock)
+
+I got the feeling that the speed changes, when tweaking the brightness of the NEO-pixels.
+
 # First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
@@ -63,10 +73,11 @@ maybe... but the coins are too small.
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8BitMixTapeClone.PNG)
 
 ### dusjagr sets up proto-lab in Tokyo hotelroom
-let's get another prototype working
-![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)
-prototyping in hotel room. not really the best setup
-![](attiny_prototyping_tokyoHotel.jpg)
-ugly backside... added big caps and that charging unit from china.
+
+let's get another prototype working  
+![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)  
+prototyping in hotel room. not really the best setup  
+![](attiny_prototyping_tokyoHotel.jpg)  
+ugly backside... added big caps and that charging unit from china.  
 ![](Attiny_NEO_PowerManagement.jpg)
 
