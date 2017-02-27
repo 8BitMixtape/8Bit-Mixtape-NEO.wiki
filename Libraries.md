@@ -4,6 +4,16 @@
 
 hmmmm? how are these libs to communicate with the neo-pixel in conflict with the other key-libraries to create sound, keep the timing correct for decent techno-mucke 130BPM forever? sequencers?
 
+What does this mean?
+
+```
+#if defined (__AVR_ATtiny85__)
+  if (F_CPU == 16000000) clock_prescale_set(clock_div_1); //what is this?
+#endif
+  
+  TCCR0B = TCCR0B & B11111000 | B00000001; //no timer pre-scaler, fast PWM
+```
+
 What is more important? Cool LEDs or good sound?
 
 ### FastLED
