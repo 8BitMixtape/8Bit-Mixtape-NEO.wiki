@@ -52,6 +52,8 @@ doesnt work on CocoMake7 \(yet\)
 
 [https://github.com/dzlonline/the\\_synth](https://github.com/dzlonline/the\_synth)
 
+seems there has been an updated fork recently: https://github.com/troisiemetype/the_synth
+
 ### CocoSynth
 
 adapted from illutron to work \(only\) on attiny85/84.
