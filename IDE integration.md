@@ -50,22 +50,9 @@ The .wav file will be saved in the same folder where your sketch .ino file is st
 
 still some confusion about the timers, pre-scalers and the speeds...
 
-http://www.re-innovation.co.uk/web12/index.php/en/blog-75/305-fast-pwm-on-attiny85
+[http://www.re-innovation.co.uk/web12/index.php/en/blog-75/305-fast-pwm-on-attiny85](http://www.re-innovation.co.uk/web12/index.php/en/blog-75/305-fast-pwm-on-attiny85)
 
 
 
-# First tries.... Feb 26
 
-Juuhuuuu... some bugs:
-
-* Maximum storage space is wrong. FIXED
-* Where does it save the .wav file. FIXED
-
-![](hex2wav_IDE_integration2.jpg)
-
-fixing the file location
-
-![](hex2wav_IDE_integration.jpg)
-
-[https://github.com/8BitMixtape/8BitMixtapePlatform](https://github.com/8BitMixtape/8BitMixtapePlatform)
 
