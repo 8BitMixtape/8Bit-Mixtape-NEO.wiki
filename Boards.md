@@ -7,8 +7,10 @@ Brainstorming:
 * NEO 8bit Mixtape
 * Berliner Schule 2000
 * Tokyo School
-* 
-**-&gt; 8Bit Mixtape NEO**
+
+
+
+-**&gt; 8Bit Mixtape NEO**
 
 # Desiging a new Board, hand-etching and beyond for production
 
@@ -24,7 +26,7 @@ I started from scratch again. making sure everything fits and is centered.
 
 ### Shenzhen ready
 
-think about extending the design for shenzhen style manufacturing.   
+think about extending the design for shenzhen style manufacturing.  
 See examples from 2016: [http://wiki.sgmk-ssam.ch/wiki/Shenzhen\_Ready](http://wiki.sgmk-ssam.ch/wiki/Shenzhen_Ready)
 
 * extra features on the backside...
