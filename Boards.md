@@ -8,8 +8,6 @@ Brainstorming:
 * Berliner Schule 2000
 * Tokyo School
 
-
-
 -**&gt; 8Bit Mixtape NEO**
 
 # Desiging a new Board, hand-etching and beyond for production
@@ -62,6 +60,10 @@ does that really matter? Rumours go the attiny works only on 5V when set to 16MH
 
 I got the feeling that the speed changes, when tweaking the brightness of the NEO-pixels.
 
+**ToDo:**
+
+* Should we add a voltage regulator 3.3V?
+* 
 # First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
