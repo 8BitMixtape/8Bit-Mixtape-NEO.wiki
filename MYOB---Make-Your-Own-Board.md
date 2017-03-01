@@ -6,13 +6,9 @@ More soon...
 
 ![](MakeYourOwn_PerfBoardEdition.jpg)
 
-
-
 ![](MakeYourOwn_PerfBoardEdition_finished.jpg)
 
-
-
-## SMD 1-sided version
+## SMD 1-sided version, with 1-Pixel
 
 See the masks being updated in the repo:
 
