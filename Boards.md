@@ -63,14 +63,19 @@ I got the feeling that the speed changes, when tweaking the brightness of the NE
 **ToDo:**
 
 * Should we add a voltage regulator 3.3V?
-* 
-# First board design, based on Schematics 0.2
+* # First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
 
 ![Making board in yogya](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/FirstPrototype_Neo03/AudioProgMixTape_MakingOf.png)
 
 # Prototype boards
+
+### Prototype for Breadboard Use
+
+### ![](MakeYourOwn_PerfBoardEdition_finished.jpg)
+
+see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
 
 ### Chris geeking with circular 12 LED rings
 
