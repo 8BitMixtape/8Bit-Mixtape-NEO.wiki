@@ -2,7 +2,7 @@
 
 Summarizing a bit the history of the developments and project that led to this!
 
-
+![](history_of_coconut.jpg)
 
 ## It all started in Goa
 
