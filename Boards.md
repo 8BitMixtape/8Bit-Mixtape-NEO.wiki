@@ -1,18 +1,16 @@
-# We have to give it a NAME!!!
+# **8Bit Mixtape NEO**
 
-Brainstorming:
-
-* ATINY Synthetizer
-* 8bit Mixtape - NEO
-* NEO 8bit Mixtape
-* Berliner Schule 2000
-* Tokyo School
-
--**&gt; 8Bit Mixtape NEO**
+See below for other boards, simple prototype board for breadboard use and other variants in development
 
 # Desiging a new Board, hand-etching and beyond for production
 
+still fixing the last details of an optimized pin-use and schematics before designing this... this is just an empty canvas sofar. 
+
+design ideas, labels and logos are welcome to be posted here.
+
 ![](Attiny_NEO_newPCB-empty.png)  
+
+
 I started from scratch again. making sure everything fits and is centered.
 
 * plugs on top or below?
@@ -21,6 +19,14 @@ I started from scratch again. making sure everything fits and is centered.
 * put a switch on top
 * where to put the Sound-prog LED?
 * Tape2Tape connector on top or below board?
+
+Made this really nice new tool in Inkscape to be able to change the pads all at once using the "Clone" function
+
+### 1206 or 0805?
+
+Hmmmm in the stores in taipei, the almost don't sell any 1206 anymore...
+
+Hand-soldeirng of 1206 was great so far in our experience. 0805 is also still possible. but kinda small.... which leads us to the next topic:
 
 ### Shenzhen ready
 
@@ -73,14 +79,16 @@ I got the feeling that the speed changes, when tweaking the brightness of the NE
 * can we communicate with 5V devices?
 * how to run it on LiPo if we want it to be on 5V?
 * CV standards?
-* 
+
 # First board design, based on Schematics 0.2
+
+this is outdated but kept here for historic reasons and cos it looks nice!
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
 
 ![Making board in yogya](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/FirstPrototype_Neo03/AudioProgMixTape_MakingOf.png)
 
-# Prototype boards
+# Prototype boards {#prototype-boards}
 
 ### Prototype for Breadboard Use
 
