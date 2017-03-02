@@ -8,6 +8,10 @@ Simplified schematics for prototyping projects on a breadboard. Includes 1 Neo-p
 
 ![](MakeYourOwn_v01_Schematic.png)
 
+**Correction:** R3 is after the R4/LED.
+
+### Pin Layout
+
 Small footprint, fits on breadboard.
 
 ![](MakeYourOwn_SMD_Edition.jpg)
