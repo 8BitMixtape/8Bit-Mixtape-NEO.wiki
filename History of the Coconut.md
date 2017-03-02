@@ -6,14 +6,6 @@ See a [presentation by dusjagr](https://www.slideshare.net/dusjagr/cocomake7-and
 
 ![](history_of_coconut_CocoMake7.jpg)
 
-## Previous Memories
-
-_SGMK Homemade 2007_
-
-![](Images/Homemade2007.jpg)
-
-Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 8Bit sounds on microcontrollers...!
-
 ## It all started in Goa
 
 After years of geeking in the SGMK community, HomeMade SummerCamps and a.n.y.m.a. Research weeks.
@@ -48,6 +40,14 @@ _The "first" BabyGnusbuino Workshop in Yogya 2013_
 ![](CocoTshirt.jpg)
 
 **Stickers are in Production now!**
+
+## Previous Memories
+
+_SGMK Homemade 2007_
+
+![](Images/Homemade2007.jpg)
+
+Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 8Bit sounds on microcontrollers...!
 
 # Links
 
