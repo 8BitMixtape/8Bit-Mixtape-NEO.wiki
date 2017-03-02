@@ -5,7 +5,11 @@ how to free even more pins on that little attiny85...
 ## Version 0.95 Final - Updates from Uwe
 
 More minor improvements, suggested by Uwe:
-*A dd  
+* Add CV In 2 (cos we can)
+* No decoupling cap, or CV out is wrong
+* That thing with the switch on the Sound-prog jack.... ?
+* What kinda swtiched jack-socket is that?
+* 
 
 ![](NeopixelV095_uwe_updates.jpg)
 
