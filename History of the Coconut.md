@@ -43,11 +43,17 @@ _The "first" BabyGnusbuino Workshop in Yogya 2013_
 
 ## Previous Memories
 
-_SGMK Homemade 2007_
+### SGMK Homemade 2007
 
 ![](Images/Homemade2007.jpg)
 
 Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 8Bit sounds on microcontrollers...!
+
+### K\_Space - Kathmandu Space Programme
+
+How to put a coconut satellie in low orbit?
+
+![](/Images/CocoSat_history.jpg)
 
 # Links
 
