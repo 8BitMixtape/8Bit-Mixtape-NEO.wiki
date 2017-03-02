@@ -77,6 +77,12 @@ I got the feeling that the speed changes, when tweaking the brightness of the NE
 
 see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
 
+### 1-sided, SMD version for Breadboard
+
+![](MakeYourOwn_SMD_Edition_finished.jpg)
+
+see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
+
 ### Chris geeking with circular 12 LED rings
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8BitMixTapeClone.PNG)
