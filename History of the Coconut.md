@@ -6,6 +6,16 @@ See a [presentation by dusjagr](https://www.slideshare.net/dusjagr/cocomake7-and
 
 ![](history_of_coconut_CocoMake7.jpg)
 
+## Previous Memories
+
+_SGMK Homemade 2007_
+
+Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer**
+
+The art of 8Bit sounds on microcontrollers...!
+
+[](/Images/Homemade2007.jpg)
+
 ## It all started in Goa
 
 After years of geeking in the SGMK community, HomeMade SummerCamps and a.n.y.m.a. Research weeks.
@@ -15,19 +25,24 @@ _Foundation of the Center for Alternative Coconut Research 2011_
 ![](history_of_coconut.jpg)
 We really needed to put a GNUSB into a Coconut for a "Wave-to-MIDI" converter.
 
+_Michi presents the BabyGnusbuino at the SGMK DIY-Umtrunk, 2012_
+
 http://wiki.sgmk-ssam.ch/wiki/Babygnusbuino-v2 
 
 ![](Babygnusbuino.jpg)
+
+_dusjagr thinks really hard about coconuts, Bangalore 2015_
 
 http://hackteria.org/wiki/CocoMake7
 
 https://cocomake7.github.io/
 
+
 ## ... and Yogyakarta
 
 https://github.com/8BitMixtape 
 
-_The "first" BabyGnusbuino Workshop in Yogya 2012_
+_The "first" BabyGnusbuino Workshop in Yogya 2013_
 
 ![](history_of_coconut_yogya.jpg)
 
