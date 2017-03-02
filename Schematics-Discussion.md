@@ -2,7 +2,16 @@
 
 how to free even more pins on that little attiny85...
 
-## Version 0.9 Final - small corrections...
+## Version 0.95 Final - Updates from Uwe
+
+More minor improvements, suggested by Uwe:
+*A dd  
+
+![](NeopixelV095_uwe_updates.jpg)
+
+
+
+## Version 0.9 Towards a Final Version - small corrections...
 
 ![](Schematics_85SoundProg_MixTape_V09.png)
 
