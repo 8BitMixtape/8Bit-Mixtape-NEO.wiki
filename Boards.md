@@ -63,7 +63,18 @@ I got the feeling that the speed changes, when tweaking the brightness of the NE
 **ToDo:**
 
 * Should we add a voltage regulator 3.3V?
-* # First board design, based on Schematics 0.2
+* Why?
+
+**Pro/Con Power Regulated:**
+
+* aref normal Vcc: voltage dividers will lead to same ratio
+* Internal ARef 2.56V: leads to different readings on pot, if battery level changes.
+* Brightness of LED is not at maximum \(although they are far too bright anyway.
+* can we communicate with 5V devices?
+* how to run it on LiPo if we want it to be on 5V?
+* CV standards?
+* 
+# First board design, based on Schematics 0.2
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/85SoundProg_MixTape_V03-NEO_RedChicken.jpg)
 
