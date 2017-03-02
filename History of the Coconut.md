@@ -49,7 +49,7 @@ _The "first" BabyGnusbuino Workshop in Yogya 2013_
 
 Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 8Bit sounds on microcontrollers...!
 
-### K\_Space - Kathmandu Space Programme
+### K\_Space - Kathmandu Space Programme 2016
 
 How to put a coconut satellie in low orbit?
 
