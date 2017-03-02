@@ -6,7 +6,9 @@
 
 Add this line to your "**Additional Board Manager URLs**" in the Preferences \(click on the little square on the right to open an editable list\):
 
-[https://github.com/8BitMixtape/8BitMixtapePlatform](#)
+http://8bitmixtape.github.io/package\_8bitmixtape\_index.json
+
+
 
 ![](8BitMixtapePackage_add.jpg)
 
@@ -51,8 +53,4 @@ The .wav file will be saved in the same folder where your sketch .ino file is st
 still some confusion about the timers, pre-scalers and the speeds...
 
 [http://www.re-innovation.co.uk/web12/index.php/en/blog-75/305-fast-pwm-on-attiny85](http://www.re-innovation.co.uk/web12/index.php/en/blog-75/305-fast-pwm-on-attiny85)
-
-
-
-
 
