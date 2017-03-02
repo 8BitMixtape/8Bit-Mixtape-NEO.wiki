@@ -37,6 +37,8 @@ See examples from 2016: [http://wiki.sgmk-ssam.ch/wiki/Shenzhen\_Ready](http://w
 * extra features on the backside...
 * ISP smd plug?
 * Extra pads on the back for adding volume poti, flat wheel.
+* other gadgets and design elements?
+* 
 
 ### Tapes talking to each other using mini-jack cables?
 
@@ -46,6 +48,8 @@ The input... before we always had them as little pin-headers on the side.
 
 * can we use stereo jack for connecting via normal cable?
 * input side, left channel for CV-in, right channel for sound-prog \(or Gate-in if used\)
+* remove the cap for decoupling!
+*
 
 ### Power-management
 
