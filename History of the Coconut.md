@@ -35,21 +35,23 @@ _The "first" BabyGnusbuino Workshop in Yogya 2013_
 
 ![](history_of_coconut_yogya.jpg)
 
-## Merchandise
+## 8Bit Mixtapes
 
-![](CocoTshirt.jpg)
+Geeking like crazy.... finding Viznut's OneLiner and implementing them on a BabyGnusbuino.
 
-**Stickers are in Production now!**
+_First Mixtape Prototype 2013_
 
-## Previous Memories
+![](Images/IMG_0598.JPG)
 
-### SGMK Homemade 2007
+# Previous Memories
+
+## SGMK Homemade 2007
 
 ![](Images/Homemade2007.jpg)
 
 Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 8Bit sounds on microcontrollers...!
 
-### K\_Space - Kathmandu Space Programme 2016
+## K\_Space - Kathmandu Space Programme 2016
 
 How to put a coconut satellie in low orbit?
 
@@ -64,4 +66,12 @@ other synth projects and audio programming by Christoph Haberer:
 [http://roboterclub-freiburg.de/atmega\_sound/atmegaSID.html](http://roboterclub-freiburg.de/atmega_sound/atmegaSID.html)
 
 [http://www.hobby-roboter.de/forum/viewtopic.php?f=5&t=3](http://www.hobby-roboter.de/forum/viewtopic.php?f=5&t=3)
+
+# Merchandise
+
+![](CocoTshirt.jpg)
+
+**Stickers are in Production now!**
+
+
 
