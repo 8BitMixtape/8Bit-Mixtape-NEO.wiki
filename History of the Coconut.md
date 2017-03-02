@@ -4,6 +4,8 @@ Summarizing a bit the history of the developments and project that led to this!
 
 See a [presentation by dusjagr](https://www.slideshare.net/dusjagr/cocomake7-and-smartcoconuts)
 
+![](history_of_coconut_CocoMake7.jpg)
+
 ## It all started in Goa
 
 After years of geeking in the SGMK community, HomeMade SummerCamps and a.n.y.m.a. Research weeks.
