@@ -53,7 +53,7 @@ Offene Do-It-Yourself-Arbeitswoche für **geniale Experimentierer. **The art of 
 
 How to put a coconut satellie in low orbit?
 
-![](/Images/CocoSat_history.jpg)
+![](Images/CocoSat_history.jpg)
 
 # Links
 
