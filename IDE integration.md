@@ -6,9 +6,7 @@
 
 Add this line to your "**Additional Board Manager URLs**" in the Preferences \(click on the little square on the right to open an editable list\):
 
-http://8bitmixtape.github.io/package\_8bitmixtape\_index.json
-
-
+[http://8bitmixtape.github.io/package_8bitmixtape_index.json](http://8bitmixtape.github.io/package_8bitmixtape_index.json)
 
 ![](8BitMixtapePackage_add.jpg)
 
