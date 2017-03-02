@@ -2,15 +2,32 @@
 
 Summarizing a bit the history of the developments and project that led to this!
 
-![](history_of_coconut.jpg)
+See a [presentation by dusjagr](https://www.slideshare.net/dusjagr/cocomake7-and-smartcoconuts)
 
 ## It all started in Goa
 
+After years of geeking in the SGMK community, HomeMade SummerCamps and a.n.y.m.a. Research weeks.
+
+_Foundation of the Center for Alternative Coconut Research 2011_
+
+![](history_of_coconut.jpg)
+We really needed to put a GNUSB into a Coconut for a "Wave-to-MIDI" converter.
+
 http://wiki.sgmk-ssam.ch/wiki/Babygnusbuino-v2 
+
+![](Babygnusbuino.jpg)
+
+http://hackteria.org/wiki/CocoMake7
+
+https://cocomake7.github.io/
+
+## ... and Yogyakarta
 
 https://github.com/8BitMixtape 
 
-https://cocomake7.github.io/
+_The "first" BabyGnusbuino Workshop in Yogya 2012_
+
+![](history_of_coconut_yogya.jpg)
 
 ## Merchandise
 
