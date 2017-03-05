@@ -1,4 +1,4 @@
-# Open Issues
+![](/assets/TRRS_plug_layout.jpg)# Open Issues
 
 ## Plugology
 
@@ -8,7 +8,7 @@
 
 http://www.mouser.tw/Search/ProductDetail.aspx?qs=WyjlAZoYn53r%252bAeL8NnrFw%3d%3d
 
-
+![](images/schematics/TRRS_plug_layout.jpg)
 
 ## Website integration
 
