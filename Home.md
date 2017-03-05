@@ -16,6 +16,8 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 * [X Acknowledgements](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/X-Acknowledgements)
 
+# What is it?
+
 #### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
 
 New Attiny85 based edition with Bootloader to program it via sound
