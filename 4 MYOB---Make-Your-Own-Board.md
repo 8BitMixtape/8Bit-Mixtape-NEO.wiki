@@ -6,7 +6,7 @@
 
 Simplified schematics for prototyping projects on a breadboard. Includes 1 Neo-pixel. Output of PB1 is filtered and put on the right channel of the mini-jack.
 
-![](images/schematics/MakeYourOwn_v01_Schematic.png)
+![](images/schematics/MakeYourOwn_v03_Schematic.png)
 
 **Correction:** R3 is after the R4/LED.
 
@@ -16,9 +16,13 @@ Small footprint, fits on breadboard.
 
 ![](images/boards/MakeYourOwn_SMD_Edition.jpg)
 
+![](images/boards/Pins_NEO-Coconut_v03.jpg)
+
 ### Mask and Making instruction
 
-![](images/boards/MakeYourOwn_MASK_v01.png)
+**NEO-Coconut v0.3**
+
+![](images/boards/MakeYourOwn_v03_MASK.png)
 
 _Don't forget to mirror it on case you use photo-etching._
 
