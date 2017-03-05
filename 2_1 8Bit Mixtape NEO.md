@@ -8,7 +8,7 @@ still fixing the last details of an optimized pin-use and schematics before desi
 
 design ideas, labels and logos are welcome to be posted here.
 
-![](Attiny_NEO_newPCB-empty.png)
+![](/images/boards/Attiny_NEO_newPCB-empty.png)
 
 I started from scratch again. making sure everything fits and is centered.
 
@@ -25,7 +25,7 @@ Made this really nice new tool in Inkscape to be able to change the pads all at 
 
 Hmmmm in the stores in taipei, the almost don't sell any 1206 anymore...
 
-![](pad_size_SMD.jpg)
+![](/images/boards/pad_size_SMD.jpg)
 
 Hand-soldeirng of 1206 was great so far in our experience. 0805 is also still possible. but kinda small.... which leads us to the next topic:
 
@@ -55,7 +55,7 @@ The input... before we always had them as little pin-headers on the side.
 
 hmmm... we need that push-switch.
 
-![](Mini-Push.jpg)
+![](/images/photos/Mini-Push.jpg)
 
 #### Chargeable?
 
@@ -91,7 +91,6 @@ this is outdated but kept here for historic reasons and cos it looks nice!
 
 ![Making board in yogya](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/FirstPrototype_Neo03/AudioProgMixTape_MakingOf.png)
 
-#  {#prototype-boards}
 
 
 

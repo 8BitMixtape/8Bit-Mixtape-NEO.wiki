@@ -46,11 +46,11 @@ on the sound prog, should we use 100nF or 10nF. both worked fine for me... \(i t
 
 seems too noisy!
 
-![](ADC_noise_oszi2.jpg)
+![](/images/photos/ADC_noise_oszi2.jpg)
 
 Lets' look closer. hmmm some oscillation...
 
-![](ADC_noise_oszi1.jpg)
+![](/images/photos/ADC_noise_oszi1.jpg)
 
 let's add another Angst-Kondenserli.
 
@@ -68,9 +68,9 @@ How should we power the board? Turns out if we don't use brown-out detection we 
 
 Now powering it from a lipo-charger unit, with battery protection. testing how long it lasts... but i guess with these small coin-lipos not too long.
 
-![](Attiny_NEO_PowerManagement.jpg)
+![](/images/photos/Attiny_NEO_PowerManagement.jpg)
 
 ## Why??
 
-![](85SoundProg_minimal-NEO.png)
+![](/images/schematics/85SoundProg_minimal-NEO.png)
 

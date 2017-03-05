@@ -11,13 +11,13 @@ More minor improvements, suggested by Uwe:
 * What kinda swtiched jack-socket is that?
 * 
 
-![](NeopixelV095_uwe_updates.jpg)
+![](/images/schematics/NeopixelV095_uwe_updates.jpg)
 
 
 
 ## Version 0.9 Towards a Final Version - small corrections...
 
-![](Schematics_85SoundProg_MixTape_V09.png)
+![](/images/schematics/Schematics_85SoundProg_MixTape_V09.png)
 
 Parts:
 
@@ -46,11 +46,11 @@ Pin Use:
 
 ## Minimal version for other sound toys
 
-![](85SoundProg_minimal-NEO.png)
+![](/images/schematics/85SoundProg_minimal-NEO.png)
 
 ## Version 0.X by chris test
 
-![](8BitMixedTapeNeoprenEdition2.jpg)
+![](/images/schematics/8BitMixedTapeNeoprenEdition2.jpg)
 
 ## Version 0.6 & 07 updates from Chris and dusjagr
 
