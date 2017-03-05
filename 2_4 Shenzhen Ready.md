@@ -17,14 +17,20 @@ To think about:
 
 ### Overview
 
-![](images/parts/pink_jack_PJ-313D-SMD.jpg)
+![](images/parts/jack_connectivity.jpg)
 
 ### TRS or TRRS, switched or not?
 
+![](images/parts/pink_jack_PJ-313D-SMD.jpg)
 
+This one can be soldered on the backside or the front!
+but not switched and only TRS.
 
 ![](images/schematics/TRRS_plug_layout.jpg)
 
+A claassic! i kinda like it. we could add a little speaker to the board and switch it off. Also do some magic on detecting the sound-prog cable is not plugged and go directly to the code. but not TRRS.
+
+TRRS could be used to send the sync signal and connect all mixtapes together.
 
 ## Power management?
 
