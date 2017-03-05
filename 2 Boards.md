@@ -24,7 +24,7 @@ Based and compatible to the [Schematics](https://github.com/8BitMixtape/8Bit-Mix
 
 ### dusjagr's 8Bit Mixtape Prototype
 
-![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)
+
 
 ![](images/boards/Tokyo_prototype_overview.jpg)
 
@@ -41,3 +41,4 @@ and a really ugly version
 ![](images/boards/Perfboard_NEO-Coconut.jpg)
 
 ![](images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
+

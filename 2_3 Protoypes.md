@@ -12,6 +12,8 @@ see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NE
 
 ![](images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
 
+![](images/boards/Pins_NEO-Coconut_v03.jpg)
+
 ## Chris geeking with circular 12 LED rings
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8BitMixTapeClone.PNG)
@@ -28,4 +30,23 @@ prototyping in hotel room. not really the best setup
 
 ugly backside... added big caps and that charging unit from china.  
 ![](images/photos/Attiny_NEO_PowerManagement.jpg)
+
+## Eagle version by Yair
+
+Hmmm eagle... why not KiCAD?
+
+![](images/schematics/ejfuyta.png)
+
+
+## 1Pixel Black-Box
+
+![](images/boards/SinglePixelPot-NEO.jpg)
+
+## ...and a really ugly version
+
+![](images/boards/SinglePixelPot-NEO_old.jpg)
+
+### 
+
+
 
