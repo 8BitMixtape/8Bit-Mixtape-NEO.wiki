@@ -16,6 +16,8 @@ coming soon...
 
 see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
 
+![](images/boards/Pins_NEO-Coconut_v03.jpg)
+
 ### Mask for etching
 
 **NEO-Coconut v0.3**
