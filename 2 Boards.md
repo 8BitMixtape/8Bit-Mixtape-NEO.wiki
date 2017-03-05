@@ -36,6 +36,6 @@ and a really ugly version
 
 ### Prototyping NEO-Coconut
 
-![](images/boards/MakeYourOwn_PerfBoardEdition_finished.jpg)
+![](images/boards/Perfboard_NEO-Coconut.jpg)
 
 ![](images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
