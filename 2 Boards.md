@@ -8,7 +8,7 @@ The [8Bit Mixtape NEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_1-
 
 ## NEO Coconut
 
-![](/images/boards/NEO-Prog-Coconut_micro.jpg)
+![](images/boards/NEO-Prog-Coconut_micro.jpg)
 
 Should add some description... Marc
 
