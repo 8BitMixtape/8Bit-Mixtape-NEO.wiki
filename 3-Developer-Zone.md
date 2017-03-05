@@ -17,7 +17,7 @@ http://www.mouser.tw/Search/ProductDetail.aspx?qs=WyjlAZoYn53r%252bAeL8NnrFw%3d%
 ## Manufacturing
 
 * Made in Taiwan
-* 
+* Which LEDs? SK6812 comes in 5050 or 3535 package
 
 
 
