@@ -46,7 +46,9 @@ Hmmm eagle... why not KiCAD?
 
 ![](images/boards/SinglePixelPot-NEO_old.jpg)
 
-### 
+## Fredrik's test on Breadboard
+
+![](images/photos/Fredrik_prototype.jpg)
 
 
 
