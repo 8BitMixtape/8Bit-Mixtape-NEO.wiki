@@ -6,17 +6,17 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 # See all details in the Chapters of this wiki
 
--&gt; [Overview](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Overview)
+* [1 Overview](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Overview)
 
--&gt; [Boards](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2-Boards)
+* [2 Boards](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2-Boards)
 
--&gt; Dev Zone
+* [3 Dev Zone](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/3-Developer-Zone)
 
--&gt; Make Your Own Board
+* [4 Make Your Own Board](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4-MYOB---Make-Your-Own-Board)
 
--&gt; History of the Coconut
+* [5 History of the Coconut](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/5-History-of-the-Coconut)
 
--&gt; Acknowledgements
+* [X Acknowledgements](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/X-Acknowledgements)
 
 #### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
 
