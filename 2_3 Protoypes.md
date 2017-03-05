@@ -4,11 +4,9 @@
 
 ### Self-made on perfboard
 
-![](images/boards/MakeYourOwn_PerfBoardEdition_finished.jpg)
+![](images/boards/Perfboard_NEO-Coconut.jpg)
 
 see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
-
-### 
 
 ## Chris geeking with circular 12 LED rings
 
