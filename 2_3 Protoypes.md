@@ -23,12 +23,11 @@ see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NE
 ### let's get another prototype working made at proto-lab in Tokyo hotelroom
 
 Making a protoype of the 8Bit Mixtape based on Schematics 0.9  
+
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)
 
-prototyping in hotel room. not really the best setup  
-![](images/photos/attiny_prototyping_tokyoHotel.jpg)
-
 ugly backside... added big caps and that charging unit from china.  
+
 ![](images/photos/Attiny_NEO_PowerManagement.jpg)
 
 ## Eagle version by Yair
