@@ -4,21 +4,23 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 ![](images/boards/Collage_boards.jpg)
 
+![](images/boards/Collage_boards.jpg)
+
+
+
 # See all details in the Chapters of this wiki
 
--> Overview
+-&gt; Overview
 
--> Boards
+-&gt; Boards
 
--> Dev Zone
+-&gt; Dev Zone
 
--> Make Your Own Board
+-&gt; Make Your Own Board
 
--> History of the Coconut
+-&gt; History of the Coconut
 
--> Acknowledgements
-
-
+-&gt; Acknowledgements
 
 #### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
 
