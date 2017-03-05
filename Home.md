@@ -6,9 +6,9 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 # See all details in the Chapters of this wiki
 
--&gt; Overview
+-&gt; [Overview](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Overview)
 
--&gt; Boards
+-&gt; [Boards](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2-Boards)
 
 -&gt; Dev Zone
 
