@@ -38,7 +38,7 @@ See the masks being updated in the repo:
 
 ![](images/boards/MakeYourOwn_PerfBoardEdition.jpg)
 
-![](/images/boards/Perfboard_NEO-Coconut.jpg)
+![](images/boards/Perfboard_NEO-Coconut.jpg)
 
 
 
