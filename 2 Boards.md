@@ -1,5 +1,7 @@
 # Overview
 
+![](images/boards/Collage_boards.jpg)
+
 ## 8Bit Mixtape NEO
 
 The [8Bit Mixtape NEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_1-8Bit-Mixtape-NEO) is the newest edition of our series of mixtapes since 2013 and will rock "officially". This image is outdated but kept here for historic reasons and cos it looks nice! New board will be designed with similar looks, but based on the updated schematics.
