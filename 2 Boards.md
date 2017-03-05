@@ -24,21 +24,8 @@ Based and compatible to the [Schematics](https://github.com/8BitMixtape/8Bit-Mix
 
 ### dusjagr's 8Bit Mixtape Prototype
 
-
-
 ![](images/boards/Tokyo_prototype_overview.jpg)
 
-### 1Pixel Black-Box
+### More Prototypes
 
-![](images/boards/SinglePixelPot-NEO.jpg)
-
-and a really ugly version
-
-![](images/boards/SinglePixelPot-NEO_old.jpg)
-
-### Prototyping NEO-Coconut
-
-![](images/boards/Perfboard_NEO-Coconut.jpg)
-
-![](images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
-
+See more [Prototypes](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_3-Protoypes) and [how to make them](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4-MYOB---Make-Your-Own-Board)
