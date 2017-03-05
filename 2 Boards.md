@@ -26,6 +26,8 @@ Based and compatible to the [Schematics](https://github.com/8BitMixtape/8Bit-Mix
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)
 
+![](images/boards/Tokyo_prototype_overview.jpg)
+
 ### 1Pixel Black-Box
 
 ![](images/boards/SinglePixelPot-NEO.jpg)
