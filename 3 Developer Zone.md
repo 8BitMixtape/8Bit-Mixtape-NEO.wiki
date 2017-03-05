@@ -1,4 +1,4 @@
-![](/assets/TRRS_plug_layout.jpg)# Open Issues
+# Open Issues
 
 ## Plugology
 
