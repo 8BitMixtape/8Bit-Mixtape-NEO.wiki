@@ -2,7 +2,7 @@
 
 See below for other boards, simple prototype board for breadboard use and other variants in development
 
-# Desiging a new Board, hand-etching and beyond for production
+## Desiging a new Board, hand-etching and beyond for production
 
 still fixing the last details of an optimized pin-use and schematics before designing this... this is just an empty canvas sofar.
 
@@ -39,7 +39,6 @@ See examples from 2016: [http://wiki.sgmk-ssam.ch/wiki/Shenzhen\_Ready](http://w
 * Extra pads on the back for adding volume poti, flat wheel.
 * other gadgets and design elements?
 * 
-
 ### Tapes talking to each other using mini-jack cables?
 
 The output of PB1 \(SOUND-PORT\) can also be used as CV, for Sequencer application.
@@ -49,7 +48,7 @@ The input... before we always had them as little pin-headers on the side.
 * can we use stereo jack for connecting via normal cable?
 * input side, left channel for CV-in, right channel for sound-prog \(or Gate-in if used\)
 * remove the cap for decoupling!
-*
+  \*
 
 ### Power-management
 
@@ -85,7 +84,7 @@ I got the feeling that the speed changes, when tweaking the brightness of the NE
 * how to run it on LiPo if we want it to be on 5V?
 * CV standards?
 
-# First board design, based on Schematics 0.2
+## First board design, based on Schematics 0.2
 
 this is outdated but kept here for historic reasons and cos it looks nice!
 
@@ -95,7 +94,9 @@ this is outdated but kept here for historic reasons and cos it looks nice!
 
 # Prototype boards {#prototype-boards}
 
-### Prototype for Breadboard Use
+## Prototype for Breadboard Use
+
+### Self-made on perfboard
 
 ### ![](MakeYourOwn_PerfBoardEdition_finished.jpg)
 
@@ -107,16 +108,24 @@ see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NE
 
 see more on how to make it [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/MYOB---Make-Your-Own-Board)
 
-### Chris geeking with circular 12 LED rings
+## Chris geeking with circular 12 LED rings
 
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/8BitMixTapeClone.PNG)
 
-### dusjagr sets up proto-lab in Tokyo hotelroom
+## dusjagr's Proto-NEO 8Bit Mixtape
 
-let's get another prototype working  
+### let's get another prototype working made at proto-lab in Tokyo hotelroom
+
+Making a protoype of the 8Bit Mixtape based on Schematics 0.9  
 ![](https://github.com/8BitMixtape/8bitMixTape-SoundProg2085/raw/master/boards/images_schematics/dusjagr_prototype_tokyo.jpg)  
+
+
 prototyping in hotel room. not really the best setup  
 ![](attiny_prototyping_tokyoHotel.jpg)  
+
+
 ugly backside... added big caps and that charging unit from china.  
 ![](Attiny_NEO_PowerManagement.jpg)
+
+
 
