@@ -23,7 +23,7 @@ To think about:
 
 
 
-![](/images/schematics/TRRS_plug_layout.jpg)
+![](images/schematics/TRRS_plug_layout.jpg)
 
 
 ## Power management?
