@@ -2,6 +2,15 @@
 
 Welcome to the 8Bit Mixtape NEO wiki!
 
+# See all details in the Chapters of this wiki
+
+-> Overview
+-> Boards
+-> Dev Zone
+-> Make Your Own Board
+-> History of the Coconut
+-> Acknowledgements
+
 #### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
 
 New Attiny85 based edition with Bootloader to program it via sound
