@@ -24,7 +24,7 @@ Based and compatible to the [Schematics](https://github.com/8BitMixtape/8Bit-Mix
 
 ### dusjagr's 8Bit Mixtape Prototype
 
-![](/images/photos/Attiny_NEO_PowerManagement.jpg)
+![](images/photos/Attiny_NEO_PowerManagement.jpg)
 
 ### 1Pixel Black-Box
 
@@ -36,6 +36,6 @@ and a really ugly version
 
 ### Prototyping NEO-Coconut
 
-![](/images/boards/MakeYourOwn_PerfBoardEdition_finished.jpg)
+![](images/boards/MakeYourOwn_PerfBoardEdition_finished.jpg)
 
-![](/images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
+![](images/boards/MakeYourOwn_SMD_Edition_finished.jpg)
