@@ -1,6 +1,6 @@
 # Got it working !!! Thx Iyok!
 
-![](/images/instructions/hex2wav_IDE_integration_working_sn.jpg)
+![](images/instructions/hex2wav_IDE_integration_working_sn.jpg)
 
 ## Adding the Board to the Arduino IDE
 
@@ -8,11 +8,11 @@ Add this line to your "**Additional Board Manager URLs**" in the Preferences \(c
 
 [http://8bitmixtape.github.io/package_8bitmixtape_index.json](http://8bitmixtape.github.io/package_8bitmixtape_index.json)
 
-![](/images/instructions/8BitMixtapePackage_add.jpg)
+![](images/instructions/8BitMixtapePackage_add.jpg)
 
 Now you can choose in the Board Manager the new package for **8Bit Mixtape**. You will get noticed if new updates are available.
 
-![](/images/instructions/8BitMixtapePackage_BoardManageer.jpg)
+![](images/instructions/8BitMixtapePackage_BoardManageer.jpg)
 
 ### Choose Board
 
@@ -36,7 +36,7 @@ Core: **Arduino Core 16MHz \(PLL/NO.BOD\)**
 
 It's working...! Just press the upload arrow. It will automatically compile and convert to .wav and play the file on your sound card.
 
-![](/images/instructions/hex2wav_IDE_integration_working.jpg)
+![](images/instructions/hex2wav_IDE_integration_working.jpg)
 
 ## Save the .wav in sketch folder
 
