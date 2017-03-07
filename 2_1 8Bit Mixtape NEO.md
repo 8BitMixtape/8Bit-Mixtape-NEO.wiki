@@ -6,6 +6,8 @@
 
 ![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
 
+See more notes on getting different designs for manufacturing on the [Shenzhen Ready Page](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_4-Shenzhen-Ready)
+
 ## 8Bit Mixtape NEO V1.0 (Hand-Made Boards)
 
 ### First self-etched board is working
@@ -23,13 +25,6 @@ Download the [design and MASK .pdf](https://github.com/8BitMixtape/8Bit-Mixtape-
 
 ### V1.0 is based on this Schematics
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/schematics_v11_8Bit-Mixtape-NEO.png)
-
-
-### Getting ready for manufacturing some Boards v2.0
-
-![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
-
-See more notes on getting different designs for manufacturing on the [Shenzhen Ready Page](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_4-Shenzhen-Ready)
 
 ## Old development notes 
 
