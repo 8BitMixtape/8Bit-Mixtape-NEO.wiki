@@ -2,7 +2,11 @@
 
 ![Working v10_taipei](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/8Bit-Mixtape_NEO_v10_giphy.gif)
 
-## 8Bit Mixtape NEO V1.0
+## ## 8Bit Mixtape NEO V2.0 (Manufactured PCBs)
+
+![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
+
+## 8Bit Mixtape NEO V1.0 (Hand-Made Boards)
 
 ### First self-etched board is working
 
