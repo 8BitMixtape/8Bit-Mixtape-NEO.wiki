@@ -1,8 +1,27 @@
 # 8Bit Mixtape NEO
 
+![Working v10_taipei](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/8Bit-Mixtape_NEO_v10_giphy.gif)
 
+## 8Bit Mixtape V1.0
 
-## Desiging a new Board, hand-etching and beyond for production
+### First self-etched board is working
+
+![Making board in Taipei](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/Making_of_MixtapeNEO_Taipei.jpg)
+
+**_ES IST VOLLBRACHT!_**
+![](images/boards/8BitMixtapeNEO_v10_the_FIRST.jpg)
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/schematics_v11_8Bit-Mixtape-NEO.png)
+
+### Getting ready for manufacturing some Boards
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
+
+See more notes on getting different designs for manufacturing on the [Shenzhen Ready Page](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_4-Shenzhen-Ready)
+
+## Old development notes 
+
+### Desiged a new Board, hand-etching and beyond for production
 
 still fixing the last details of an optimized pin-use and schematics before designing this... this is just an empty canvas sofar.
 
