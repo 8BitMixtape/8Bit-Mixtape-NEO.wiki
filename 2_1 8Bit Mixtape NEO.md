@@ -11,9 +11,17 @@
 **_ES IST VOLLBRACHT!_**
 ![](images/boards/8BitMixtapeNEO_v10_the_FIRST.jpg)
 
+### Design
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/8BitMixtapeNEO_v10_design.jpg)
+
+Download the [design and MASK .pdf](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/8BitMixtapeNEO_v11.pdf)
+
+### V1.0 is based on this Schematics
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/schematics_v11_8Bit-Mixtape-NEO.png)
 
-### Getting ready for manufacturing some Boards
+
+### Getting ready for manufacturing some Boards v2.0
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
 
