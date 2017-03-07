@@ -2,11 +2,43 @@
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
 
-# The Dark Side of the Board
+## The Dark Side of the Board
+
+### Features to add on the backside
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/BackSide_features_Mixtape-NEO.jpg)
 
-# PCBway order details
+### Pads for adding extra stuff
+
+Audio extras:
+* volume wheel
+* Mosfet (which one?) amplification stage for driving speakers
+* sot23 or 223 package? (dusjagr goes for 223)
+* extra Audio Filters - Wolfgang style
+* 
+
+Power extras:
+* USB micro pads (only power lines)
+* pads for SMD battery holder CR2032 (for Ucok)
+* (LiPo charging circuit...) maybe next time...
+
+Sync and connectivity
+* Extra connections for the Sync-out from Reset pin (missing so far)
+* Uwe's Sync circuit (sot223? what part?)
+* CV in 2 for geeks
+
+Other connections:
+* solder-pads below for potentiometers
+* through hole for the 8pin DIL socket?
+* ISP pads. just in case (standard and mixtape un-standard)
+* side pin-headers also from below solderable
+
+Extra designs and logos
+* hmmmm.. so many credits don't fit on the frontside
+* website: 8bitmixtape.github.io
+
+
+## PCBway order details
 
 ![](images/photos/PCBway_settings.jpg)
 
