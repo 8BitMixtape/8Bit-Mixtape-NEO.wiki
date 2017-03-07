@@ -1,7 +1,5 @@
 # PCB Design for Manufacturing
 
-
-
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
 
 
@@ -10,7 +8,9 @@
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/BackSide_features_Mixtape-NEO.jpg)
 
+# PCBway order details
 
+![](images/photos/PCBway_settings.jpg)
 
 # Discussion about easy available parts for manufacturing and DIY
 
