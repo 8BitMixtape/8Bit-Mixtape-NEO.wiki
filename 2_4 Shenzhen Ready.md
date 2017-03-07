@@ -1,3 +1,17 @@
+# PCB Design for Manufacturing
+
+
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
+
+
+
+# The Dark Side of the Board
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/BackSide_features_Mixtape-NEO.jpg)
+
+
+
 # Discussion about easy available parts for manufacturing and DIY
 
 ## SMD 1206 or 0805 or both?
