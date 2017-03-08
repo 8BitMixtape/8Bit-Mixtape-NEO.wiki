@@ -2,6 +2,8 @@
 
 ![](images/photos/hex2wav_IDE_integrated_ascii.jpg)
 
+This is based on the new port of [hex2wav to c++](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/3_4-Hex2Wav)
+
 # Got it working !!! Thx Iyok!
 
 ![](images/instructions/hex2wav_IDE_integration_working_sn.jpg)
