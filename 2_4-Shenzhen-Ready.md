@@ -39,8 +39,15 @@ Other connections:
 
 Extra designs and logos
 * hmmmm.. so many credits don't fit on the frontside
-* website: 8bitmixtape.github.io
 
+websites 
+* 8bitmixtape.github.io
+* Roboterclub-Freiburg.de
+* lifepatch.org
+
+Some japanese fonts: http://www.akibatec.net/wabunfont/category/edo.html
+
+### 
 
 ## PCBway order details
 
