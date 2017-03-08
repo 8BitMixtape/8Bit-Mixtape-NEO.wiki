@@ -2,6 +2,10 @@
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
 
+Or of course just black on the board, not the cupper.
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/8BitMixtapeNEO_v12_dimension_edition.png)
+
 ## The Dark Side of the Board
 
 ### Features to add on the backside
