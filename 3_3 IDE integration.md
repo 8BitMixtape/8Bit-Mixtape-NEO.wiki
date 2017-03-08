@@ -1,3 +1,7 @@
+# New update 0.0.8
+
+![](images/photos/hex2wav_IDE_integrated_ascii.jpg)
+
 # Got it working !!! Thx Iyok!
 
 ![](images/instructions/hex2wav_IDE_integration_working_sn.jpg)
