@@ -25,6 +25,8 @@ coming soon!
 
 would be great to "listen" to the attiny from a browser. so i can look at values from sensor from my (notvery) smart-phone.
 
+https://publiclab.org/wiki/webjack
+
 # How can one MixTape talk to the other one?
 
 CV... yes. but using this communication?
