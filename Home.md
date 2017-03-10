@@ -2,7 +2,7 @@
 
 Welcome to the 8Bit Mixtape NEO wiki!
 
-![](/images/boards/Collage_boards.jpg)
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/NEO_overview_boards.jpg)
 
 # See all details in the Chapters of this wiki
 
