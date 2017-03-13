@@ -8,7 +8,7 @@ https://github.com/ChrisMicro/AttinySound
 notes:
 ascii made [here](http://patorjk.com/software/taag/#p=display&h=2&f=Rectangles&t=dusjagr)
 
-## Useful code-snippets
+## Useful Mixtape code-snippets
 
 ### Reading the buttons
 
@@ -23,4 +23,9 @@ maybe we should only ready 8but values anyway... 10bit is sooo the future!
 
 ## Geeking with the LEDs
 
+Seems that [Adafruit libary](https://github.com/adafruit/Adafruit_NeoPixel) works great.
+
+## Making Sound
+
+See other pages on [Libraries](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_1-Libraries)
 
