@@ -1,5 +1,35 @@
 # PCB Design for Manufacturing
 
+## Version 1.4 Taiwan Edition
+
+### Shenzhen Ready - Double sided boards
+Playing around with different combination of copper layer and soldermask... Gold-coated and matte black soldermaks. sometimes a bit of white silkscreen.
+
+**Frontside Show all Copper, Backside Black-covered**
+
+![](images/boards/Designs_for_Manufacturing_Gold-Black.png)
+
+**All Black**
+
+![](images/boards/Designs_for_Manufacturing_black.png)
+
+**Naked board - looks like DIY?**
+
+![](images/boards/Designs_for_Manufacturing_naked.png)
+
+## Tokyo Edition
+
+Pfff... with this process. kinda difficult to change the designs. but the top text easy to replace.
+
+![](images/boards/MixTape_TokyoEdition.png)
+
+## Comments and ideas
+
+* fix the pads for the 3535 Neo-pixels
+* 
+
+## Old Notes and Ideas
+
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/ShenzhenReady/Mixtape_Manufacture_design_possibilities.jpg)
 
 Or of course just black on the board, not the cupper.
@@ -15,37 +45,42 @@ Or of course just black on the board, not the cupper.
 ### Pads for adding extra stuff
 
 Audio extras:
+
 * volume wheel
-* Mosfet (which one?) amplification stage for driving speakers
-* sot23 or 223 package? (dusjagr goes for 223)
+* Mosfet \(which one?\) amplification stage for driving speakers
+* sot23 or 223 package? \(dusjagr goes for 223\)
 * extra Audio Filters - Wolfgang style
 * 
-
 Power extras:
-* USB micro pads (only power lines)
-* pads for SMD battery holder CR2032 (for Ucok)
-* (LiPo charging circuit...) maybe next time...
+
+* USB micro pads \(only power lines\)
+* pads for SMD battery holder CR2032 \(for Ucok\)
+* \(LiPo charging circuit...\) maybe next time...
 
 Sync and connectivity
-* Extra connections for the Sync-out from Reset pin (missing so far)
-* Uwe's Sync circuit (sot223? what part?)
+
+* Extra connections for the Sync-out from Reset pin \(missing so far\)
+* Uwe's Sync circuit \(sot223? what part?\)
 * CV in 2 for geeks
 
 Other connections:
+
 * solder-pads below for potentiometers
 * through hole for the 8pin DIL socket?
-* ISP pads. just in case (standard and mixtape un-standard)
+* ISP pads. just in case \(standard and mixtape un-standard\)
 * side pin-headers also from below solderable
 
 Extra designs and logos
+
 * hmmmm.. so many credits don't fit on the frontside
 
-websites 
+websites
+
 * 8bitmixtape.github.io
 * Roboterclub-Freiburg.de
 * lifepatch.org
 
-Some japanese fonts: http://www.akibatec.net/wabunfont/category/edo.html
+Some japanese fonts: [http://www.akibatec.net/wabunfont/category/edo.html](http://www.akibatec.net/wabunfont/category/edo.html)
 
 ### 
 
@@ -57,8 +92,6 @@ Some japanese fonts: http://www.akibatec.net/wabunfont/category/edo.html
 
 ## SMD 1206 or 0805 or both?
 
-
-
 ## The Audio Plug
 
 For the 8Bit Mixtape we go for a 2 plug system.
@@ -69,7 +102,6 @@ To think about:
 * should the plug be on the back or front -&gt; stability of board when on the table.
 * colors?
 * 
-
 ### Overview
 
 ![](images/parts/jack_connectivity.jpg)
@@ -78,7 +110,7 @@ To think about:
 
 ![](images/parts/pink_jack_PJ-313D-SMD.jpg)
 
-This one can be soldered on the backside or the front!
+This one can be soldered on the backside or the front!  
 but not switched and only TRS.
 
 ![](images/schematics/TRRS_plug_layout.jpg)
@@ -93,11 +125,7 @@ TRRS could be used to send the sync signal and connect all mixtapes together.
 
 ### recharchable
 
-
 ## NEO-pixels
 
 5050 or 3535?
-
-
-
 
