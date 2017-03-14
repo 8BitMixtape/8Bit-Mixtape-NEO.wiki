@@ -1,6 +1,6 @@
 ![Working v10_taipei](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/8Bit-Mixtape_NEO_v10_giphy.gif)
 
-## 8Bit Mixtape NEO V2.0 (Manufactured PCBs)
+## 8Bit Mixtape NEO V2.xx (Manufactured PCBs)
 
 ![](images/boards/Designs_for_Manufacturing_Gold-Black.png)
 
@@ -8,15 +8,15 @@ See more notes on getting different designs for manufacturing on the [Shenzhen R
 
 ![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
 
-## 8Bit Mixtape NEO V1.0 (Hand-Made Boards)
+## 8Bit Mixtape NEO V1.xx (Hand-Made Boards)
 
 ### Version 1.6 Tokyo Edition
 
-
+![](images/boards/TokyoEdition_inthemaking.png)
 
 ### Version 1.5 Dimension Plus Edition
 
-![](images/boards/MixTape_TokyoEdition.png)
+![](images/boards/TapeiEdition_inthemaking.png)
 
 ### First self-etched board is working
 
