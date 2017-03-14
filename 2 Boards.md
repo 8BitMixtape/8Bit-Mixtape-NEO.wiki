@@ -30,4 +30,4 @@ Based and compatible to the [Schematics](https://github.com/8BitMixtape/8Bit-Mix
 
 ### More Prototypes
 
-See more [Prototypes](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_3-Protoypes) and [how to make them](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4-MYOB---Make-Your-Own-Board)
+See more [Prototypes](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_3-Protoypes) and [how to make them](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_7-MYOB---Make-Your-Own-Board)
