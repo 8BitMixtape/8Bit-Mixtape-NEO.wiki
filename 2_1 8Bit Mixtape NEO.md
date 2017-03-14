@@ -31,7 +31,7 @@ See more notes on getting different designs for manufacturing on the [Shenzhen R
 
 Download the [design and MASK .pdf](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/8Bit-Mixtape-NEO_v1/8BitMixtapeNEO_v11.pdf)
 
-### V1.0 is based on this Schematics
+### V1.xx are all based on this Schematics
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/schematics_v11_8Bit-Mixtape-NEO.png)
 
 ## Old development notes 
