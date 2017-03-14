@@ -1,5 +1,3 @@
-# Overview
-
 ![](images/boards/Collage_boards.jpg)
 
 ## 8Bit Mixtape NEO
