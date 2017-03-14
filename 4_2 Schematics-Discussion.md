@@ -2,7 +2,15 @@
 
 how to free even more pins on that little attiny85...
 
-## Version 0.95 Final - Updates from Uwe
+##
+
+## updated the most recent contributions into this Schematics
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/schematics_v11_8Bit-Mixtape-NEO.png)
+
+![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/NeopixelV096_schematics.jpg)
+
+## Version 0.95 kinda(Final) - Updates from Uwe
 
 More minor improvements, suggested by Uwe:
 * Add CV In 2 (cos we can)
@@ -12,7 +20,6 @@ More minor improvements, suggested by Uwe:
 * 
 
 ![](images/schematics/NeopixelV095_uwe_updates.jpg)
-
 
 ## Version 0.9 Towards a Final Version - small corrections...
 
