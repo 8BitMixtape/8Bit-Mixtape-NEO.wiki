@@ -2,11 +2,21 @@
 
 ## 8Bit Mixtape NEO V2.0 (Manufactured PCBs)
 
-![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
+![](images/boards/Designs_for_Manufacturing_Gold-Black.png)
 
 See more notes on getting different designs for manufacturing on the [Shenzhen Ready Page](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_4-Shenzhen-Ready)
 
+![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
+
 ## 8Bit Mixtape NEO V1.0 (Hand-Made Boards)
+
+### Version 1.6 Tokyo Edition
+
+
+
+### Version 1.5 Dimension Plus Edition
+
+![](images/boards/MixTape_TokyoEdition.png)
 
 ### First self-etched board is working
 
