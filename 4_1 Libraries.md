@@ -1,3 +1,57 @@
+## Dedicated 8Bit Mixtape library
+
+https://github.com/8BitMixtape/_8Bit-Mixtape-NEO-Lib
+-> forked from: https://github.com/ChrisMicro/_8Bit-Mixtape-NEO-Lib
+
+first version... 0.0.1
+
+**We need better names for it!**
+
+here some suggestions:
+
+neolib.h -> 8Bit-Mixtape-NEO.h
+neobegin(); -> mixtape.begin                  
+
+### How to use the neolib library
+
+You also need this library installed:
+[Adafruit_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
+
+Add this on top of your sketch
+
+```
+#include "neolib.h"
+```
+
+Do this in the setup()
+
+```
+void setup() 
+{
+  neobegin();
+}
+```
+
+functions in the library
+
+
+```
+extern Adafruit_NeoPixel pixels;
+
+void neobegin();
+uint8_t getButton();
+uint16_t analogReadScaled(uint8_t channel);
+void displayBinaryValue(uint16_t value, uint32_t color);
+void setColorAllPixel(uint32_t color);
+void rainbowCycle(uint8_t wait, uint8_t rounds, uint8_t rainbowPixels);
+uint32_t Wheel(byte WheelPos);
+```
+
+
+
+
+
+
 ## Controlling the NEO-pixels
 
 ### Conflicts of timers from these libraries?
