@@ -35,7 +35,7 @@ void setup()
 
 ### functions in the library
 
-```
+
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* Specific functions of the 8Bit Mixtape NEO
  ___ _____ _ _      _____ _     _                  _____ _____ _____ 
@@ -50,14 +50,42 @@ void setup()
   |__/___\__|   
                 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
-```
 
-```
+
+
+Hallooo
+Stuff
+
 extern Adafruit_NeoPixel pixels;
 
 void neobegin();
 uint8_t getButton();
 uint16_t analogReadScaled(uint8_t channel);
+
+
+
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/* Specific functions of the NEO-Pixel Library
+ _____ _____ _____        _         _ 
+|   | |   __|     |   ___|_|_ _ ___| |
+| | | |   __|  |  |  | . | |_'_| -_| |
+|_|___|_____|_____|  |  _|_|_,_|___|_|
+                     |_|              
+========================================================================================================================
+   _________    
+  | NEO()   |   void setColorAllPixel(uint32_t color)                   -> Sets all the pixels to the same color
+  |  o___o  |   void displayBinrayValue(uint16_t value, uint32_t color) -> displays binary number
+  |__/___\__|   uint32_t Wheel(byte WheelPos)                           -> Input a value 0 to 255 to get a color value.   
+                                                                        The colours are a transition r - g - b - back to r. 
+                void rainbowCycle(uint8_t wait, uint8_t rounds)         -> makes a Rainbow :-)  
+                
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+```
+
+```
 void displayBinaryValue(uint16_t value, uint32_t color);
 void setColorAllPixel(uint32_t color);
 void rainbowCycle(uint8_t wait, uint8_t rounds, uint8_t rainbowPixels);
