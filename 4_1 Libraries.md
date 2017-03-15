@@ -38,7 +38,6 @@ void setup()
 #### Reading the interface
 
 ```
-
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* Specific functions of the 8Bit Mixtape NEO
  ___ _____ _ _      _____ _     _                  _____ _____ _____ 
@@ -57,7 +56,6 @@ void setup()
 void neobegin();
 uint8_t getButton();
 uint16_t analogReadScaled(uint8_t channel);
-
 ```
 
 #### Controlling the Pixels
@@ -68,15 +66,11 @@ You also need this library installed:
 
 
 ```
-
 extern Adafruit_NeoPixel pixels;
-
-
 ```
 
 
 ```
-
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* Specific functions of the NEO-Pixel Library
  _____ _____ _____        _         _ 
@@ -94,19 +88,16 @@ extern Adafruit_NeoPixel pixels;
                 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 
-
 void displayBinaryValue(uint16_t value, uint32_t color);
 void setColorAllPixel(uint32_t color);
 void rainbowCycle(uint8_t wait, uint8_t rounds, uint8_t rainbowPixels);
 uint32_t Wheel(byte WheelPos);
-
 ```
 
 #### Making sound
 
 
 ```
-
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* Specific functions of the 8Bit Mixtape NEO
  _____         _   _                    _    _____               _     
@@ -123,7 +114,6 @@ uint32_t Wheel(byte WheelPos);
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 
 void playBeep(long, long)
-
 ```
 
 
@@ -195,33 +185,27 @@ adapted from illutron to work \(only\) on attiny85/84.
 
 uses PB0 \(OCR0\) so some timers are disabled, but delay\(\) and millis\(\) was recoded into the CocoSynth library. timing not always so precise. also some issues with the analogRead. on the Attiny85 seems ADC is also turned off, but can be turned back on in the code.
 
-`#include <core_adc.h>`
+#include <core_adc.h>`
 
-`//override arduino main function`
 
-`//make timer and pwm available for CocoSynth`
 
-`int main(void) {`
+```
+//override arduino main function
+//make timer and pwm available for CocoSynth
+int main(void) {
+//disable millis & pwm
+//init();
+//enable analogRead
+ADC_PrescalerSelect( ADC_ARDUINO_PRESCALER );
+ADC_Enable();
+setup();
+for (;;)
+loop();
+return 0;
+}
+```
 
-`//disable millis & pwm`
 
-`//init();`
-
-`//enable analogRead`
-
-`ADC_PrescalerSelect( ADC_ARDUINO_PRESCALER );`
-
-`ADC_Enable();`
-
-`setup();`
-
-`for (;;)`
-
-`loop();`
-
-`return 0;`
-
-`}`
 
 ### Chris the\_synth
 
