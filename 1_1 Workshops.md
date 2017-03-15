@@ -2,7 +2,7 @@
 
 ## Dimension Plus LAB, Taipei, Taiwan
 
-4. April
+4th April
 
 ## Tokyo, Japan
 
