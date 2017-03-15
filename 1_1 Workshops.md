@@ -1,12 +1,20 @@
 # Upcoming Workshops
 
-## Dimension Plus LAB, Taipei, Taiwan
+## Pre-Proto Workshops, Taipei, Taiwan
 
-4th April
+15-20. April
 
 ## Tokyo, Japan
 
 1/2. April
+
+## Dimension Plus LAB, Taipei, Taiwan
+
+4th April
+
+## Yogyakarta, Indonesia
+
+tba early April
 
 ## Singapore
 
