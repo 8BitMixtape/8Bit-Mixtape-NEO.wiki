@@ -10,14 +10,16 @@ coming soon...
 
 # Gär Lämpli
 
-`ROM = 28 4D 95 3 0 0 80 40`
-  `Chip = DS18B20`
-  `Data = 1 72 1 FF FF 7F FF FF FF C5  CRC=C5`
-  `Temperature = 23.12 Celsius, 73.62 Fahrenheit`
-`ROM = 28 FF F2 B8 70 16 5 76`
-  `Chip = DS18B20`
-  `Data = 1 47 2 55 0 7F FF C 10 16  CRC=16`
-  `Temperature = 36.44 Celsius, 97.59 Fahrenheit`
+```
+ROM = 28 4D 95 3 0 0 80 40
+  Chip = DS18B20
+  Data = 1 72 1 FF FF 7F FF FF FF C5  CRC=C5
+  Temperature = 23.12 Celsius, 73.62 Fahrenheit
+ROM = 28 FF F2 B8 70 16 5 76
+  Chip = DS18B20
+  Data = 1 47 2 55 0 7F FF C 10 16  CRC=16
+  Temperature = 36.44 Celsius, 97.59 Fahrenheit
+```
 
 # Make Your Own Board
 
