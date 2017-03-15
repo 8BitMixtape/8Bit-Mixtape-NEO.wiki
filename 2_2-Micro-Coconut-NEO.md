@@ -10,6 +10,14 @@ coming soon...
 
 # Gär Lämpli
 
+Based on this new attiny bootloader and a minimal board to check / follow a fermentation curve time/temp profile and show by different colors.
+
+Working on it for the upcoming [Koji and Miso workshop](http://wlu18www30.webland.ch/wiki/Miso) at Dimension Plus Lab in Taipei.
+
+## Adding Sensors 
+
+* DS18B20 is a water-proofed sensor based on the [Maxim 1-Wire Digital Thermometer](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf).
+
 ```
 ROM = 28 4D 95 3 0 0 80 40
   Chip = DS18B20
