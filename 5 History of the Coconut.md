@@ -71,7 +71,9 @@ other synth projects and audio programming by Christoph Haberer:
 
 ![](images/merchandise/CocoTshirt.jpg)
 
-**Stickers are in Production now!**
+**Stickers are here!**
+
+![](images/merchandise/CocoStickers.jpg)
 
 
 
