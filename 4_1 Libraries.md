@@ -35,7 +35,7 @@ void setup()
 
 ### functions in the library
 
-
+#### Reading the interface
 
 ```
 
@@ -54,23 +54,28 @@ void setup()
                 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 
-
-```
-
-
-
-Hallooo
-Stuff
-
-extern Adafruit_NeoPixel pixels;
-
 void neobegin();
 uint8_t getButton();
 uint16_t analogReadScaled(uint8_t channel);
 
+```
+
+#### Controlling the Pixels
+
+You also need this library installed:
+[Adafruit_NeoPixel](https://github.com/adafruit/Adafruit\_NeoPixel)
 
 
 
+```
+
+extern Adafruit_NeoPixel pixels;
+
+
+```
+
+
+```
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* Specific functions of the NEO-Pixel Library
@@ -89,19 +94,42 @@ uint16_t analogReadScaled(uint8_t channel);
                 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 
-```
 
-```
 void displayBinaryValue(uint16_t value, uint32_t color);
 void setColorAllPixel(uint32_t color);
 void rainbowCycle(uint8_t wait, uint8_t rounds, uint8_t rainbowPixels);
 uint32_t Wheel(byte WheelPos);
+
+```
+
+#### Making sound
+
+
+```
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/* Specific functions of the 8Bit Mixtape NEO
+ _____         _   _                    _    _____               _     
+|   __|_ _ ___| |_| |_ ___    ___ ___ _| |  |   __|___ _ _ ___ _| |___ 
+|__   | | |   |  _|   |_ -|  | .'|   | . |  |__   | . | | |   | . |_ -|
+|_____|_  |_|_|_| |_|_|___|  |__,|_|_|___|  |_____|___|___|_|_|___|___|
+      |___|                                                                                    
+========================================================================================================================
+   _________    
+  | 8Bit(x) |   void playBeep(long freq_Hz, long duration_ms)
+  |  o___o  |   
+  |__/___\__|   
+               
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+void playBeep(long, long)
+
 ```
 
 
 
 
-
+# Other libraries we are looking at
 
 ## Controlling the NEO-pixels
 
