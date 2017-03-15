@@ -2,7 +2,7 @@
 
 ## Pre-Proto Workshops, Taipei, Taiwan
 
-15-20. April
+15-20. March
 
 ## Tokyo, Japan
 
