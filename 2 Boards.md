@@ -1,5 +1,7 @@
 ![](images/boards/Collage_boards.jpg)
 
+All the board designs can be found in the [github repo](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/tree/master/boards). And check the different chapters to learn more about the specific boards.
+
 ## 8Bit Mixtape NEO
 
 The [8Bit Mixtape NEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_1-8Bit-Mixtape-NEO) is the newest edition of our series of mixtapes since 2013 and will rock "officially". 
@@ -15,6 +17,24 @@ This image is outdated but kept here for historic reasons and cos it looks nice!
 ![](images/boards/NEO-Prog-Coconut_micro.jpg)
 
 Should add some description... Marc
+
+## Gär Lämpli
+
+![](images/boards/dusjagrs_garlampli_blacked.jpg)
+
+See the [Hackteria Wiki](http://wlu18www30.webland.ch/wiki/G%C3%A4r_L%C3%A4mpli) for more info. The output of our creative PCB design tool diy-CAD is on this git repo.
+
+## DIMI-8
+
+Honoring Erkki Kurenniemi
+
+![](images/boards/IMG_20170317_045715.jpg)
+
+in progress...
+
+## 8Bit NEO Euro-Rack
+
+Anyone?
 
 ## Other Prototypes
 
