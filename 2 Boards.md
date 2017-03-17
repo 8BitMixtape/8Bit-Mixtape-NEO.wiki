@@ -24,6 +24,8 @@ This image is outdated but kept here for historic reasons and cos it looks nice!
 
 Should add some description... Marc
 
+![](images/boards/SelfMade_NEO-Coconnuts.png)
+
 ## Gär Lämpli
 
 ![](images/boards/dusjagrs_garlampli_blacked.jpg)
