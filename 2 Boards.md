@@ -20,13 +20,18 @@ This image is outdated but kept here for historic reasons and cos it looks nice!
 
 ## NEO Coconut
 
+### The core of audio-prog attiny85 boards
 ![](images/boards/NEO-Prog-Coconut_micro.jpg)
 
 Should add some description... Marc
 
+### easy to DIY but we could aim to produce thousands!
+
 ![](images/boards/SelfMade_NEO-Coconnuts.png)
 
-## Gär Lämpli
+OCPC: One Coconut per Child!
+
+### Gär Lämpli
 
 ![](images/boards/dusjagrs_garlampli_blacked.jpg)
 
