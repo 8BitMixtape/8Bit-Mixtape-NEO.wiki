@@ -44,7 +44,7 @@ in progress...
 
 Anyone?
 
-![](images/Euro-Racks/8Bit-NEO_EuroRack_designDraft_01.png)
+![](images/Euro-Rack/8Bit-NEO_EuroRack_designDraft_01.png)
 
 ## Other Prototypes
 
