@@ -8,6 +8,8 @@ Many of the prototypes below are etched by hand during the PCB-residency by dusj
 
 ![](images/boards/making_of_etchedBoards.jpg)
 
+
+
 ## 8Bit Mixtape NEO
 
 The [8Bit Mixtape NEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_1-8Bit-Mixtape-NEO) is the newest edition of our series of mixtapes since 2013 and will rock "officially". 
@@ -41,6 +43,8 @@ in progress...
 ## 8Bit NEO Euro-Rack
 
 Anyone?
+
+![](images/Euro-Racks/8Bit-NEO_EuroRack_designDraft_01.png)
 
 ## Other Prototypes
 
