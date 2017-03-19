@@ -119,6 +119,8 @@ A claassic! i kinda like it. we could add a little speaker to the board and swit
 
 TRRS could be used to send the sync signal and connect all mixtapes together.
 
+https://www.aliexpress.com/store/group/3-5mm-Female-Jack/1708466_500917156/2.html?spm=2114.12010612.0.0.HBjrQf&SortType=bestmatch_sort&g=y
+
 ## Power management?
 
 ### Power switch
