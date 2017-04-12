@@ -8,7 +8,7 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 Add this to your additional hardware manager: http://8bitmixtape.github.io/package_8bitmixtape_index.json
 
-See more on:  https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
+See more [on](http://hackteria.org/wiki/G%C3%A4r_L%C3%A4mpli#diy-CAD_.7C_A_Creative_PCB_design_tool_for_Children-direct-to-manufacturing):  https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
 
 # See all details in the Chapters of this wiki
 
