@@ -20,6 +20,8 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 # What is it?
 
+Need to add some clear description here...
+
 ![Working v10_taipei](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/8Bit-Mixtape_NEO_v10_giphy.gif)
 
 #### Renamed to 8Bit Mixtape NEO / Formerly known as 8bitMixTape-SoundProg2085
