@@ -14,7 +14,9 @@ was fun!
 
 ## Dimension Plus LAB, Taipei, Taiwan
 
-4th April
+4th April. See fbook: https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1_1-Workshops
+
+MixTape Clinic... still going on
 
 ## Yogyakarta, Indonesia
 
