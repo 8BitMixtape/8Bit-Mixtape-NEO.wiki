@@ -4,6 +4,12 @@ Welcome to the 8Bit Mixtape NEO wiki!
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/NEO_overview_boards.jpg)
 
+## Arduino IDE-Integration
+
+Add this to your additional hardware manager: http://8bitmixtape.github.io/package_8bitmixtape_index.json
+
+See more on:  https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration
+
 # See all details in the Chapters of this wiki
 
 * [1 Overview](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Overview)
