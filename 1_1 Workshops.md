@@ -4,6 +4,10 @@
 
 15-20. March
 
+was fun!
+
+![](images/keith_dusjagr_mixtapeGeeking.jpg)
+
 ## Tokyo, Japan
 
 1/2. April
@@ -20,7 +24,7 @@ tba early April
 
 tba mid april
 
-
 ## Make Munich, München, Germany
 
 6/7. May
+
