@@ -6,7 +6,7 @@
 
 was fun!
 
-![What here?](images/photos/keith_dusjagr_mixtapeGeeking.jpg)
+![What here?](images/photos/keith_dusjagr_mixtapeGeeking.jpg "Keith and dusjagr geeking with mixtapes")
 
 ## Tokyo, Japan
 
