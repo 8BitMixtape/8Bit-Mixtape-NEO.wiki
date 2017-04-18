@@ -4,7 +4,7 @@ how to free even more pins on that little attiny85...
 
 ## updated the most recent contributions into this Schematics
 
-![](images/schematics/8BitMixtapeNEO_Schematics_096.svg)
+![](images/schematics/Schematic_v096_8BitMixtape-NEO.png)
 
 ![](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/boards/images_schematics/NeopixelV096_schematics.jpg)
 
