@@ -4,6 +4,9 @@
 
 ![](images/boards/Designs_for_Manufacturing_Gold-Black.png)
 
+These boards are based on Schematics 0.96:
+![](images/schematics/Schematic_v096_8BitMixtape-NEO.png)
+
 See more notes on getting different designs for manufacturing on the [Shenzhen Ready Page](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/2_4-Shenzhen-Ready)
 
 ![](images/boards/8BitMixtapeNEO_v20_Minimal.jpg)
