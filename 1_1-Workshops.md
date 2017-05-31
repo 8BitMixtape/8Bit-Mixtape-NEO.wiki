@@ -30,3 +30,11 @@ tba mid april
 
 6/7. May
 
+## Technical Museum & Radiona, Zagreb, Croatia
+
+8/9. June 2017
+
+More info on: 
+
+
+
