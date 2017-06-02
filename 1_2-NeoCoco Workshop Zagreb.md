@@ -4,7 +4,9 @@
 ### Overview
 Sat & Sunday, 10/11. June, Technical Museum, Zagreb
 
-### Technical
+Blablba
+
+### Credits
 
 ## Mentor: Marc Dusseiller aka dusjagr
 
