@@ -1,5 +1,5 @@
 ## Neo Coco Workshop
-**Sat & Sunday, 10/11. June, Technical Museum, Zagreb**
+**Sat & Sunday, 10/11. June, Tehnicki Muzej Nikola Tesla, Zagreb**
 
 ![](images/ZagrebWorkshop/NeoCoco_Rande.jpg)
 
