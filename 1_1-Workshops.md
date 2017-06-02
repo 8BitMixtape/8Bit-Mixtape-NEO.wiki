@@ -34,7 +34,7 @@ tba mid april
 
 8/9. June 2017
 
-More info on: 
+More info [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1_2-NeoCoco-Workshop-Zagreb)
 
 
 
