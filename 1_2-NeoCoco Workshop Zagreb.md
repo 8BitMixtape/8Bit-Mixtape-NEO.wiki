@@ -2,7 +2,7 @@
 ![](images/ZagrebWorkshop/NeoCoco_Rande.jpg)
 
 ### Overview
-Sat & Sunday, 10/11. June, Technical Museum, Zagreb
+**Sat & Sunday, 10/11. June, Technical Museum, Zagreb**
 
 Blablba
 
@@ -13,4 +13,4 @@ Blablba
 ![dusjagr portrait Kampfbrille](images/ZagrebWorkshop/dusjagr_Kampfbrille.jpg)
 
 ### Talk "Workshopology beyond the Coconut"
-Friday 9. June, Radiona, Zagreb
+**Friday 9. June, Radiona, Zagreb**
