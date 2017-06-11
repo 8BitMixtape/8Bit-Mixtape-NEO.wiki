@@ -17,6 +17,8 @@ During the NeoCoco Workshop the participants will learn how to solder SMD (surfa
 * full on soldering session!
 * testing hardware and debugging
 
+![](images/ZagrebWorkshop/NeoCoco_ZagrebPride.jpg)
+
 **Sunday 13 - 16h**
 * What is this TinyAudioBoot programming?
 * Testing different [synths](https://8bitmixtape.github.io/).
@@ -24,7 +26,7 @@ During the NeoCoco Workshop the participants will learn how to solder SMD (surfa
 * Overview of extra libraries
 * Jam-Session
 
-![](images/ZagrebWorkshop/NeoCoco_ZagrebPride.jpg)
+
 
 ### Getting Started
 
