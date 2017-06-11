@@ -11,6 +11,10 @@ During the NeoCoco Workshop the participants will learn how to solder SMD (surfa
 
 ### Schedule
 
+### Getting Started
+
+see documentation [here](1-Getting-Started.md)
+
 ### Credits
 
 
