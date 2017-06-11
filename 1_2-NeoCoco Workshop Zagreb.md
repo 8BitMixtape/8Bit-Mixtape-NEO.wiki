@@ -24,6 +24,8 @@ During the NeoCoco Workshop the participants will learn how to solder SMD (surfa
 * Overview of extra libraries
 * Jam-Session
 
+![](images/ZagrebWorkshop/NeoCoco_ZagrebPride.jpg)
+
 ### Getting Started
 
 see documentation [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Getting-Started)
