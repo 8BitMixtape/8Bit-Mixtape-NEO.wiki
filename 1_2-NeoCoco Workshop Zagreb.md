@@ -11,9 +11,22 @@ During the NeoCoco Workshop the participants will learn how to solder SMD (surfa
 
 ### Schedule
 
+**Saturday 11 - 14h**
+* Introduction
+* How to solder SMD
+* full on soldering session!
+* testing hardware and debugging
+
+**Sunday 13 - 16h**
+* What is this TinyAudioBoot programming?
+* Testing different [synths](https://8bitmixtape.github.io/).
+* Programming yourself -> [Arduino IDE integration](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/4_3-IDE-integration)
+* Overview of extra libraries
+* Jam-Session
+
 ### Getting Started
 
-see documentation [here](1-Getting-Started.md)
+see documentation [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1-Getting-Started)
 
 ### Credits
 
