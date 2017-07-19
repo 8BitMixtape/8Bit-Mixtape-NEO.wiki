@@ -169,6 +169,12 @@ doesnt work on CocoMake7 \(yet\)
 * sometimes crashed on the attiny in combination wiht sound making
 * some tststs... high-pitch is still audible on the soundport
 
+### light_ws2812
+
+ws2812 library by the author of micronucleus bootloader, seems very optimized and works just fine with 8BitMixtape-Neo (todo: test with CocoSynth)
+
+[https://github.com/cpldcpu/light_ws2812](https://github.com/cpldcpu/light_ws2812)
+
 ## Making Sound
 
 ### the\_synth by illutron and dzl
