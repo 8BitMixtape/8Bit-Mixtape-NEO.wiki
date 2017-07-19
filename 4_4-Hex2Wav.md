@@ -2,7 +2,9 @@ under construction
 
 ## Command line hex2wav uploader
 
-[https://github.com/ATtinyTeenageRiot/hex2wav](https://github.com/ATtinyTeenageRiot/hex2wav)
+Command line program written in c++ used for uploading program to TinyAudioBoot
+
+Source: [https://github.com/ATtinyTeenageRiot/hex2wav](https://github.com/ATtinyTeenageRiot/hex2wav)
 
 ## Web interface and library hex2wavjs
 
