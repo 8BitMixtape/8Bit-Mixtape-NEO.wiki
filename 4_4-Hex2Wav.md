@@ -1,11 +1,12 @@
 under construction
 
-## commandline uploader
+## command line hex2wav uploader
 
 [https://github.com/ATtinyTeenageRiot/hex2wav](https://github.com/ATtinyTeenageRiot/hex2wav)
 
-## web interface
+## web interface and library hex2wavjs
 
-[https://8bitmixtape.github.io/8Bit-Mixtape-NEO/webpage/](https://8bitmixtape.github.io/8Bit-Mixtape-NEO/webpage/)
+Library: [https://github.com/AttinyTeenageRiot/hex2wavjs](https://github.com/AttinyTeenageRiot/hex2wavjs)
 
-a but nore info about what this is? Iyok?
+Demo: [http://attinyteenageriot.github.io/hex2wavjs/](http://attinyteenageriot.github.io/hex2wavjs/)
+
