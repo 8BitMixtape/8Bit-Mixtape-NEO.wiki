@@ -6,7 +6,7 @@ Source: [https://github.com/ATtinyTeenageRiot/hex2wav](https://github.com/ATtiny
 
 ## Web interface and library hex2wavjs
 
-Javascript library for interacting with [TinyAudioBoot](https://github.com/ATtinyTeenageRiot/TinyAudioBoot/) and [8BitMixtapeNEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO)
+## Javascript library for interacting with [TinyAudioBoot](https://github.com/ATtinyTeenageRiot/TinyAudioBoot/) and [8BitMixtapeNEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO)
 
 Library: [https://github.com/AttinyTeenageRiot/hex2wavjs](https://github.com/AttinyTeenageRiot/hex2wavjs)
 
