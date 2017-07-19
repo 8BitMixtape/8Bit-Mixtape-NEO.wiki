@@ -1,5 +1,3 @@
-under construction
-
 ## Command line hex2wav uploader
 
 Command line program written in c++ used for uploading program to TinyAudioBoot
