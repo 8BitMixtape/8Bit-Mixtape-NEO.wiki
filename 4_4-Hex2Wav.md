@@ -1,10 +1,10 @@
 under construction
 
-## command line hex2wav uploader
+## Command line hex2wav uploader
 
 [https://github.com/ATtinyTeenageRiot/hex2wav](https://github.com/ATtinyTeenageRiot/hex2wav)
 
-## web interface and library hex2wavjs
+## Web interface and library hex2wavjs
 
 Javascript library for interacting with [TinyAudioBoot](https://github.com/ATtinyTeenageRiot/TinyAudioBoot/) and [8BitMixtapeNEO](https://github.com/8BitMixtape/8Bit-Mixtape-NEO)
 
