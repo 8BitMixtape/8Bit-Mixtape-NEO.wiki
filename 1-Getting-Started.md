@@ -11,7 +11,7 @@ A specific bootloader \([TinyAudioBoot](https://github.com/ChrisMicro/TinyAudioB
 
 very very simple!
 
-### Try it now! click play button below
+### Try it now! click play button below:
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_8Pixel-OneLiners/NEO_8Pixel-OneLiners.ino.wav
 
