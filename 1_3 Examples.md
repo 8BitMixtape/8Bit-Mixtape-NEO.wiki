@@ -69,20 +69,20 @@ java -jar ~/Arduino/AttinySound/_053_IrqPcControlSynth/java/Main_IrqPcController
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_054_IrqPcControlSynth_usingNeoLib_colorGeeked/NEO_054_IrqPcControlSynth_usingNeoLib_colorGeeked.ino.wav
 
-## Family Mart Chime#
+### Family Mart Chime
 
 Because we can... Greetings from Taipei!
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_022_FamilyMart/NEO_022_FamilyMart.ino.wav
 
-## One Pixel Board
+### One Pixel Board
 
 Ada_1Pixel_oneliners
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/Ada_1Pixel_NEO-OneLiner/Ada_1Pixel_NEO-OneLiner.ino.wav
 
 
-## Gär Lämpli - ギャランプリー - 起酵燈仔
+### Gär Lämpli - ギャランプリー - 起酵燈仔
 
 Gär Lämpli - ギャランプリー
 
