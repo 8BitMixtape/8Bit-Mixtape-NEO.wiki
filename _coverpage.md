@@ -1,6 +1,6 @@
 <!-- _coverpage.md -->
 
-![logo](neo_logo.svg)
+![logo](logo/neo_logo.svg)
 
 # 8BitMixtape-NEO <small>HW v0.96 SW v0.13</small>
 
