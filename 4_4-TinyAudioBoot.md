@@ -13,7 +13,6 @@ Attiny85 version of [Audioboot](http://www.hobby-roboter.de/forum/viewtopic.php?
 ## Projects using TinyAudioBoot
 
 - 8BitMixtape NEO
-
 - [Synsonique Drum](https://janostman.wordpress.com/2017/07/10/synsonique-drum/) 
 
 ## Credits
