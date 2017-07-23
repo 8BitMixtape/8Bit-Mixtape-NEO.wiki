@@ -3,7 +3,7 @@
 Package source https://github.com/8BitMixtape/8BitMixtapePlatform
 
 * ### Package Version 0.0.20
-  * [Hex2Wav](4_4.1-Hex2Wav.md) add bas script to detect 64/32 linux, added multi arch binary
+  * [Hex2Wav](4_4.1-Hex2Wav.md) add bash script to detect 64/32 linux, added multi arch binary
 
 * ### Package Version 0.0.19
   * [Hex2Wav](4_4.1-Hex2Wav.md): FIXED Linux 64 Bit issue, broken on 32bit
