@@ -5,7 +5,7 @@ Thanks to Claude Winterberg and Christoph Stähli for the development and adjust
 
 ### Schematics and BOM
 
-
+![](/images/FilterBOM_schematics.pdf)
 
 ## Designing a dedicated Mixtape Formfactor board
 
