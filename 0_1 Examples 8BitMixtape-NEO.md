@@ -56,6 +56,7 @@ https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/_061_8NeoPixelSe
 A nice little synth noisy toy.
 
 Updated the synth (12), for cooler LED effects and other stuff
+
 https://github.com/8BitMixtape/Neocococat/raw/master/code/02.%20synths/_012_miniSynthWithNeoPixels_Coco_updated/_012_miniSynthWithNeoPixels_Coco_updated.ino.wav
 
 
