@@ -20,7 +20,7 @@ Download printable [8BitMixtapeNEO_PartsPlacement](https://github.com/8BitMixtap
 ### Backside
 | Part            | Value    | SMD-Code   | Amount |
 | ----------------|----------|------------|--------|
-| C5              | 10µF     |            |   1    |
+| C4              | 10µF     |            |   1    |
 
 ## Tips for SMD soldering
 coming soon... 
