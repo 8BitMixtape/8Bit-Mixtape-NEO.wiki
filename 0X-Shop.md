@@ -1,10 +1,10 @@
-We are selling!!!
+![](images/HongKong_Workshop/mixtape_LabDPlus_03.jpg)We are selling!!!
 
 # Series I - DIY Kits for 8Bit Mixtape NEO
 
 ## "Just for Pro's" SMD Kit
 
-
+![](images/HongKong_Workshop/Parts_overview_dimensionplus_style.jpg)
 
 ## "Easy Kit" SMD-preassembled
 
@@ -20,7 +20,7 @@ We are selling!!!
 
 ## on demand - Hipster versions
 
-
+![](images/HongKong_Workshop/80ies_Mixtape_3d.gif)
 
 # Series II - coming soon... (est Jan 2018)
 
