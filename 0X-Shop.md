@@ -10,7 +10,17 @@ We are selling!!!
 
 ![](images/Kits_for_shop_theMaking.jpg)
 
+## "Deluxe Add-Ons"
+* Gold Chain
+* 3d-printed case
+* Internal Speaker
+* LiPo battery and charging unit
+* bling bling
+
+
 ## on demand - Hipster versions
+
+
 
 # Series II - coming soon... (est Jan 2018)
 
