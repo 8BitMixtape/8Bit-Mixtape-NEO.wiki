@@ -2,7 +2,7 @@
 
 ![](images/mixtape_SMD-Kit_package.jpg)
 
-### Series 1 | Batch 001/002 - Dimension Plus Special Edition | Made in Taiwan
+### Series 1 | Batch 001/002 - Lab by Dimension Plus | Taiwan Special Edition
 ![](images/HongKong_Workshop/mixtape_LabDPlus_03.jpg)
 
 ###Series 1 | Batch 003 - Berliner Schule | Monoshop Special Edition
@@ -28,6 +28,7 @@
 
 ## on demand - Hipster versions ([contact shop](mailto:shop@8bitmixtape.cc))
 
+![](images/tag_products_mixtape.png)
 
 # Series II - coming soon... (est Jan 2018)
 
