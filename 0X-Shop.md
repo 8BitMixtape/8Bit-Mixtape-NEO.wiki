@@ -36,6 +36,12 @@
 * new design elements
 * factory pre-assembled version of "Easy Kit"
 
+# Special Vintage Series - 8Bit Mixtape 1.0 RETRO (limited)
+
+A re-birth of the classic 2014 Manila Edition, now compatible to AudioProg and NEO!!
+
+
+
 # Where to buy it
 
 ## In Your Local Shop
