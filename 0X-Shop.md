@@ -83,5 +83,5 @@ https://www.dymax.io/
 
 ## Online Re-sellers
 
-get in contact with us! mailto:shop@8bitmixtape.cc
+get in contact with us! [mailto:shop@8bitmixtape.cc](mailto:shop@8bitmixtape.cc)
 
