@@ -8,6 +8,8 @@ We are selling!!!
 
 ## "Easy Kit" SMD-preassembled
 
+![](images/Kits_for_shop_theMaking.jpg)
+
 ## on demand - Hipster versions
 
 # Series II - coming soon... (est Jan 2018)
@@ -15,4 +17,28 @@ We are selling!!!
 * Minor improvements for battery positioning
 * new design elements
 * factory pre-assembled versions
+
+# Where to buy it
+
+## In Your Local Shop
+
+### Berlin
+
+
+### Hong Kong
+
+
+### Shenzhen
+
+
+### Taipei
+
+
+### Tel Aviv
+
+
+### Zürich
+
+
+
 
