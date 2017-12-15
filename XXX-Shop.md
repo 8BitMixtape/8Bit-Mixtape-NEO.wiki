@@ -13,9 +13,7 @@ clarify your order:
 
 ![](images/Series1_kits_boards_overview.jpg)
 
-### Series I | Batch 001/002 - Lab by Dimension Plus | Taiwan Special Edition
-
-###Series I | Batch 003 - Berliner Schule | Monoshop Special Edition
+Series I | Batch 001/002 - Lab by Dimension Plus | Taiwan Special Edition - Batch 003 - Berliner Schule | Monoshop Special Edition
 
 # Series I - DIY Kits for 8Bit Mixtape NEO
 
