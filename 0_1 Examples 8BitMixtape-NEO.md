@@ -24,22 +24,15 @@ https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/wavFiles/05092008_Chr
 
 Algorithmic sounds, inspired by Viznut. Updated the classic OneLiners to the 8Bit Mixtape NEO, turn on/off visuals.
 
- ´snd = t*((t>>12|t>>8)&63&t>>(p1>>3));´
+ `snd = t*((t>>12|t>>8)&63&t>>(p1>>3));`
 
-* leftPot: changes something in the formula
+* leftPot: changes something in the formula (p1, in example above)
 * turn leftPot to left to toggle between analogWrite and digitalWrite
 * right change sample speed
 * buttonLeft: changing OneLiner
-* buttonRight: Stop NEO-pixel updating
+* buttonRight: Stop NEO-pixel Visuals (makes clearer sound)
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_8Pixel-OneLiners/NEO_8Pixel-OneLiners.ino.wav
-
-
-### Attiny SoundPitix-VCO NEO
-
-A simple VCO, slightly outdated software syhnth, but cool with visuals now. Board needs to be restarted again after upload to work properly.
-
-https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/_003_soundPittix_NEO-Buttons/_003_soundPittix_NEO-Buttons.ino.wav
 
 ### IrqPcControlSynth 054
 
@@ -65,19 +58,26 @@ Updated sequencer, more colors, adjust envelope, smooth waveform selection:
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/_061_8NeoPixelSequencer_dusjagrMod2/_061_8NeoPixelSequencer_dusjagrMod2.ino.wav
 
+### NeoPixel Sequencer 062 with Sync-Out
+
+See [here](/0_3-Sync_to_KORG_and_PO.md "here")
+
 ### MiniSynthWithNeoPixels_Coco
-A nice little synth noisy toy.
+A nice little synth noisy toy. We should add more settings to it.
+
+* rightButton: toggle to always ON, and switch to next setting
+* leftButton: trigger tone once and start ADSR.
+* pots do various things that I will never understand....
 
 Updated the synth (12), for cooler LED effects and other stuff
 
 https://github.com/8BitMixtape/Neocococat/raw/master/code/02.%20synths/_012_miniSynthWithNeoPixels_Coco_updated/_012_miniSynthWithNeoPixels_Coco_updated.ino.wav
 
-
-
-
 ### Family Mart Chime
 
 Because we can... Greetings from Taipei!
+
+* Press rightButton to start playing the "song"
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_022_FamilyMart/NEO_022_FamilyMart.ino.wav
 
@@ -87,6 +87,11 @@ Ada_1Pixel_oneliners
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/Ada_1Pixel_NEO-OneLiner/Ada_1Pixel_NEO-OneLiner.ino.wav
 
+### (Attiny SoundPitix-VCO NEO)
+
+Outdated, but here due to historic reasons. A simple VCO, slightly outdated software syhnth, but cool with visuals now. Board needs to be restarted again after upload to work properly.
+
+https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/_003_soundPittix_NEO-Buttons/_003_soundPittix_NEO-Buttons.ino.wav
 
 ### Gär Lämpli - ギャランプリー - 起酵燈仔
 
