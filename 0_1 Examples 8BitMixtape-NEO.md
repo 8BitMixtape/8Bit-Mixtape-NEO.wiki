@@ -12,8 +12,8 @@ https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_000_testcomp
 ### 05092008_ChrisMicro_TraschMetalResearchGroup
 
 A claasiic by ChrisMicro!! Sounds like a heavy metal guitar or Pulp Fictions soundtrack. 
-* Left pot defines pitch, 
-* right pot how fast the guitar is plucked.  
+* leftPot defines pitch, 
+* rightPot how fast the guitar is plucked.  
 * buttons do nothing. 
 * sorry now LEDs, bro...
 
@@ -23,6 +23,14 @@ https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/wavFiles/05092008_Chr
 ### NEO_8Pixel_oneliners
 
 Algorithmic sounds, inspired by Viznut. Updated the classic OneLiners to the 8Bit Mixtape NEO, turn on/off visuals.
+
+ ´snd = t*((t>>12|t>>8)&63&t>>(p1>>3));´
+
+* leftPot: changes something in the formula
+* turn leftPot to left to toggle between analogWrite and digitalWrite
+* right change sample speed
+* buttonLeft: changing OneLiner
+* buttonRight: Stop NEO-pixel updating
 
 https://github.com/8BitMixtape/8Bit-Mixtape-NEO/raw/master/Code/NEO_8Pixel-OneLiners/NEO_8Pixel-OneLiners.ino.wav
 
