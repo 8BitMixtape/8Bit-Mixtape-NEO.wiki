@@ -4,6 +4,32 @@
 
 ## In Your Local Shop
 
+## ASIA
+
+### Hong Kong
+
+#### Lab by DimensionPlus HK
+
+[http://labbydimensionplus.co/hk/](http://labbydimensionplus.co/hk/)
+
+### Taipei
+
+#### Lab by DimensionPlus TW
+
+[https://www.facebook.com/labdptw/](https://www.facebook.com/labdptw/)
+
+### Tel Aviv
+
+#### Thrash Addiction
+
+[https://www.facebook.com/THRASH-ADDICTION-220246228032952](https://www.facebook.com/THRASH-ADDICTION-220246228032952/)
+
+### Yogyakarta
+
+#### Official 8Bitmixtape Shop
+
+[http://shop.8bitmixtape.cc/product/8bitmixtapeneo/](http://shop.8bitmixtape.cc/product/8bitmixtapeneo/)
+
 ## EUROPE
 
 ### Berlin
@@ -35,30 +61,6 @@
 #### loops&bits
 
 [https://www.loopsandbits.ch/](https://www.loopsandbits.ch/)
-
-## ASIA
-
-### Hong Kong
-
-#### Lab by DimensionPlus HK
-
-[http://labbydimensionplus.co/hk/](http://labbydimensionplus.co/hk/)
-
-### Taipei
-
-#### Lab by DimensionPlus TW
-
-[https://www.facebook.com/labdptw/](https://www.facebook.com/labdptw/)
-
-### Tel Aviv
-
-#### Thrash Addiction
-
-[https://www.facebook.com/THRASH-ADDICTION-220246228032952](https://www.facebook.com/THRASH-ADDICTION-220246228032952/)
-
-### Yogyakarta
-
-[http://shop.8bitmixtape.cc/product/8bitmixtapeneo/](http://shop.8bitmixtape.cc/product/8bitmixtapeneo/)
 
 ## Online Re-sellers
 
