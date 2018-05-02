@@ -1,6 +1,6 @@
 
 
-# Where to buy it
+# Where to buy 8BitMixtapeNEO
 
 ## In Your Local Shop
 
