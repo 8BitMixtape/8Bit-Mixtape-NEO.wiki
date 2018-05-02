@@ -22,7 +22,7 @@
 
 #### Thrash Addiction
 
-[https://www.facebook.com/THRASH-ADDICTION-220246228032952](https://www.facebook.com/THRASH-ADDICTION-220246228032952/)
+[http://thrashaddiction.com](http://thrashaddiction.com)
 
 ### Yogyakarta
 
