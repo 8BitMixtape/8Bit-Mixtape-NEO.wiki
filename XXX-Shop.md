@@ -1,14 +1,8 @@
-# [We are selling!!!](mailto:shop@8bitmixtape.cc)
+# We are selling!!!
 
-Send a mail to [shop@8bitmixtape.cc](mailto:shop@8bitmixtape.cc)
+## Order your mixtape here [http://shop.8bitmixtape.cc/product/8bitmixtapeneokit/](http://shop.8bitmixtape.cc/product/8bitmixtapeneokit/)
 
-clarify your order:
-
-* \(....\) "Just for Pro's" DIY SMD soldering Kit - [65 €](https://www.paypal.me/8bitmixtape/65eur) ~~75€~~
-* \(....\) "Easy Kit" \(SMD-presoldered\) - [85 €](https://www.paypal.me/8bitmixtape/85eur) ~~95€~~
-* \(....\) Deluxe add-ons \(Goldchetteli, LiPo Batterie and other goodies\) - € on demand
-* \(....\) payment cash, invoice, banktransfer or [PayPal](https://www.paypal.me/8bitmixtape/85eur)
-* \(....\) Personal meeting, Pick-Up, Bring-In, per Post \(send adress\)
+## Check Local distributor here [http://neo.8bitmixtape.cc/shop/distributor](http://neo.8bitmixtape.cc/shop/distributor)
 
 **Free Shipping Worldwide!!!**
 
@@ -20,15 +14,15 @@ Batch 003 - Berliner Schule \| Monoshop Special Edition
 
 # Series I - DIY Kits for 8Bit Mixtape NEO
 
-## "Just for Pro's" SMD Kit \([65 €](https://www.paypal.me/8bitmixtape/65eur) ~~instead of 75€~~\)
+## "Just for Pro's" SMD Kit \([65 €](http://shop.8bitmixtape.cc/product/8bitmixtapeneokit/) ~~instead of 75€~~\)
 
 ![](images/HongKong_Workshop/Parts_overview_dimensionplus_style.jpg)
 
-## "Easy Kit" SMD-preassembled \([85 €](https://www.paypal.me/8bitmixtape/85eur) ~~instead of 95€~~\)
+## "Easy Kit" SMD-preassembled \([85 €](http://shop.8bitmixtape.cc/product/8bitmixtapeneokit/) ~~instead of 95€~~\)
 
 ![](images/Kits_for_shop_theMaking.jpg)
 
-## "Deluxe Add-Ons" \([on demand](https://www.paypal.me/8bitmixtape/)\)
+## "Deluxe Add-Ons" \([on demand](mailto:shop@8bitmixtape.cc)\)
 
 * Gold Chain
 * 3d-printed case
