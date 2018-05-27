@@ -1,6 +1,6 @@
 # Parts Placement
 
-![](images/8BitMixtapeNEO_PartsPlacement_V03.png)
+![](images/8BitMixtapeNEO_PartsPlacement_front_v05.png)
 
 Download printable [8BitMixtapeNEO_PartsPlacement](https://github.com/8BitMixtape/8BitmixtapeNEO_ShenzhenReady/blob/master/8BitMixtapeNEO_PartsPlacement_V04.pdf)
 
