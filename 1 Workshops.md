@@ -2,17 +2,13 @@
 
 ## mixtapeica @ Radiona, Zagreb, Croatia
 
-20. Jan 2019
+20th Jan 2019, 13-18h
 
-
+See more here
 
 ## mixtapeica @ Ljudmila, Ljubljana, Slovenia
 
-22. Jan 2019
-
-
-
-
+22th Jan 2019, 17-23h
 
 # Workshops 2018
 
@@ -21,8 +17,6 @@
 8/9. December 2018 @ MechArtLab
 
 ## WSK Festival, Manila, The Philipines
-
-
 
 # Workshops 2017
 
@@ -79,6 +73,4 @@ More info [here](https://github.com/8BitMixtape/8Bit-Mixtape-NEO/wiki/1_2-NeoCoc
 ## TAxT Workshops, Taoyuan, Taiwan
 
 Oct 2017
-
-
 
