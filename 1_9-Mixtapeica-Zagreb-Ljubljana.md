@@ -2,17 +2,29 @@
 
 ## Description 
 
-Finally another build and code Workshop-Tour for making the famous 8Bit Mixtape NEO is happening in Zagren and Ljubljana! Join us for a weekend of soldering and experimenting with lo-fi 8Bit soundzzz and bluuurrrps.
+Finally another build and code Workshop-Tour for making the famous 8Bit Mixtape NEO is happening in Zagreb and Ljubljana! Join us for a session of soldering and experimenting with lo-fi 8Bit soundzzz and bluuurrrps.
 
 The 8Bit Mixtape NEO is a lo-fi 8Bit synthesizer based on the Arduino-compatible ATTINY85, featuring 2 Pots, 2 Buttons and 8 addressable RGB Neo-pixels. The key feature of the new 8Bit Mixtape NEO is the easiness of uploading new codes using an audio communication protocol.
 
+The 8Bit Mixtape NEO has been developed since Winter 2017 by dusjagr, ChrisMicro (RoboterClub Freiburg), Budi Prakosa (Lifepatch) and many other contributors! Since December 2018 it's ready for sale on our new website
+
 ## 20. Jan @ Radiona, Zagreb
+Sunday, 13-18h
+
+Location:
+
 
 ## 22. Jan @ Ljudmila, Ljubljana
+Tuesday, 17-23h 
+
+Location:
+
 
 # 8Bit Mixtape Special Edition 2019
 
+Stay tuned for a special edition dedicated and limited to ONLY this tour mixtapeica!
 
+![](/images/V30_WSK-SpecialEdition_2018.png)
 
 
 ## Related Info on the 8Bit Mixtape
