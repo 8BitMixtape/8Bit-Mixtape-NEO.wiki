@@ -13,6 +13,8 @@ The 8Bit Mixtape NEO is a lo-fi 8Bit synthesizer based on the Arduino-compatible
 # 8Bit Mixtape Special Edition 2019
 
 
+
+
 ## Related Info on the 8Bit Mixtape
 
 Check-out what other people wrote about it:
