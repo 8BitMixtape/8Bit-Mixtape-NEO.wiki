@@ -46,6 +46,11 @@ Web: https://hackteria.org/wiki/Dusjagr
 
 
 ## 22. Jan @ Ljudmila, Ljubljana
+**DATUM:** 22. januar 2019 | 17.00 – 23.00 
+**MENTOR:** Marc Dusseiller
+**LOKACIJA:** osmo/za, Slovenska 54, 1000 Ljubljana 
+**PRIJAVE:** delavnica@ljudmila.org
+
 Na delavnici bodo udeleženci pod mentorstvom Marca Dusseillerja izdelali lasten 8Bit Mixtape NEO - lo-fi 8-bitni sintetizator - osnovan na z Arduinom kompatibilnem ATTINY85, ki ima vhod in izhod zvoka, 2 potenciometra, 2 tipki in 8 neodvisnih RGB Neo-pikslov. Odlika novega 8Bit Mixtape NEO je enostavno nalaganje programske kode z uporabo zvočnega protokola komunikacije, zgolj s predvajanjem .wav zvočne datoteke z računalnika, pametnega telefona ali predvajalnika kaset. 
 
 Delavnica bo potekala v angleščini. Število udeležencev je omejeno, zato se, prosimo, prijavite/najavite na delavnica@ljudmila.org. 
